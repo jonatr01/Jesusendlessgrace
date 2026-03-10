@@ -1,0 +1,282 @@
+/* 
+  GOSPEL - CLEAN EDITORIAL DESIGN SYSTEM
+  Focus: Monumental Typography, Minimalist Symbolism, Extreme Whitespace
+*/
+
+.gospel-clean-bg {
+    background-color: #000000;
+    color: #FFFFFF;
+}
+
+/* ─── Sticky Scene Container ─── */
+.gospel-sticky-scene {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* ─── Cinematic Grain ─── */
+.gospel-grain {
+    position: fixed;
+    inset: 0;
+    z-index: 99;
+    pointer-events: none;
+    opacity: 0.04;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+/* ─── Monumental Typography ─── */
+.gospel-monumental-text {
+    font-size: clamp(4rem, 15vw, 12rem);
+    font-weight: 900;
+    line-height: 0.9;
+    letter-spacing: -0.05em;
+    text-transform: uppercase;
+    text-align: center;
+    color: white;
+}
+
+.gospel-sub-monumental {
+    font-size: clamp(1rem, 3vw, 1.5rem);
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: rgba(246,207,75, 0.8);
+    /* Refined Gold */
+    margin-bottom: 2rem;
+}
+
+/* ─── Minimalist Symbolism ─── */
+
+/* [SCENE 1: BROKENNESS] - Dynamic Shadow Blur */
+.gospel-broken-void {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, transparent 0%, #000 70%);
+}
+
+/* [SCENE 2: THE CROSS] - Abstract Pillar of Light */
+.gospel-cross-pillar {
+    width: 2px;
+    height: 60vh;
+    background: linear-gradient(to bottom, transparent, #F6CF4B, transparent);
+    box-shadow: 0 0 40px rgba(246,207,75, 0.5);
+    position: relative;
+    z-index: 2;
+}
+
+.gospel-cross-beam {
+    width: 30vw;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #F6CF4B, transparent);
+    box-shadow: 0 0 40px rgba(246,207,75, 0.5);
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* [SCENE 3: THE TOMB] - Geometric Void & Eclipse */
+.gospel-tomb-portal {
+    width: 40vh;
+    height: 40vh;
+    border-radius: 50%;
+    border: 1px solid rgba(246,207,75, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.gospel-tomb-stone-minimal {
+    width: 100%;
+    height: 100%;
+    background: #000;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    z-index: 2;
+}
+
+.gospel-tomb-light {
+    position: absolute;
+    inset: -20%;
+    background: radial-gradient(circle at center, rgba(246,207,75, 0.6) 0%, transparent 70%);
+    filter: blur(40px);
+    z-index: 1;
+}
+
+/* [SCENE 4: RESURRECTION] - Pure Light Explosion */
+.gospel-risen-bloom {
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    background: radial-gradient(circle at center, rgba(255, 255, 255, 0.15) 0%, transparent 80%);
+    mix-blend-mode: screen;
+}
+
+/* ─── Scroll Progress ─── */
+.gospel-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: #F6CF4B;
+    transform-origin: 0%;
+    z-index: 100;
+}
+
+/* ─── Story Text Blocks ─── */
+.gospel-story-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    text-align: center;
+}
+
+.gospel-word {
+    display: inline-block;
+    margin-right: 0.3em;
+    font-size: 1.25rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.4);
+    transition: color 0.4s ease;
+}
+
+.gospel-word.active {
+    color: #FFFFFF;
+}
+
+/* Animations */
+@keyframes pulseLight {
+
+    0%,
+    100% {
+        opacity: 0.5;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.8;
+        transform: scale(1.05);
+    }
+}
+
+.animate-pulse-light {
+    animation: pulseLight 4s infinite ease-in-out;
+}
+
+/* ─── Cinematic Scene Backgrounds ─── */
+.gospel-scene-bg {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.gospel-scene-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.4) contrast(1.1);
+    transform: scale(1.05);
+}
+
+.gospel-scene-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom,
+            rgba(0, 0, 0, 0.8) 0%,
+            transparent 30%,
+            transparent 70%,
+            rgba(0, 0, 0, 0.9) 100%);
+    z-index: 1;
+}
+
+/* ─── Emotional Narrative Typography ─── */
+.gospel-narrative-glow {
+    text-shadow: 0 0 30px rgba(246,207,75, 0.15);
+}
+
+.gospel-italic-accent {
+    font-family: var(--font-playfair);
+    font-style: italic;
+    color: #F6CF4B;
+    opacity: 0.9;
+}
+
+/* ─── Reflection Section ─── */
+.reflection-glow {
+    position: absolute;
+    width: 60vw;
+    height: 60vw;
+    background: radial-gradient(circle, rgba(246,207,75, 0.1) 0%, transparent 70%);
+    filter: blur(80px);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* ─── SACRED PATHWAY & DECISION ─── */
+.decision-glow-surface {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 50% 100%, rgba(246,207,75, 0.05) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.abc-pathway-connector {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(246,207,75, 0.2), transparent);
+    z-index: -1;
+}
+
+.grace-pulse-button {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.grace-pulse-button::before {
+    content: '';
+    position: absolute;
+    inset: -50%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.4) 0%, transparent 60%);
+    opacity: 0;
+    transition: opacity 0.5s;
+    pointer-events: none;
+}
+
+.grace-pulse-button:hover::before {
+    opacity: 1;
+    animation: grace-btn-flare 2s infinite ease-out;
+}
+
+@keyframes grace-btn-flare {
+    0% {
+        transform: scale(0.5) opacity(0);
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1.5) opacity(0);
+    }
+}
+
+.divine-particle {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: #F6CF4B;
+    border-radius: 50%;
+    pointer-events: none;
+}

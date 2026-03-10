@@ -1,0 +1,863 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==============================================
+   JesusEndlessGrace Design System
+   ============================================== */
+
+:root {
+  /* ── Backgrounds ── */
+  --background: #0B0B0B;
+  --surface-1: #111111;
+  --surface-2: #151515;
+  --surface-3: #1A1A1A;
+
+  /* ── Gold System (3 tiers) ── */
+  --gold-text: #F6CF4B;
+  /* For text on dark */
+  --gold-button: #FFD84D;
+  /* For buttons, badges */
+  --gold-hover: #FFE37A;
+  /* Hover state */
+  --gold-muted: rgba(246, 207, 75, 0.12);
+  --gold-glow: rgba(255, 216, 77, 0.10);
+
+  /* ── Text Hierarchy ── */
+  --text-primary: #F2F2F2;
+  --text-secondary: rgba(242, 242, 242, 0.75);
+  --text-tertiary: rgba(242, 242, 242, 0.55);
+  --text-muted: rgba(242, 242, 242, 0.35);
+
+  /* ── Borders ── */
+  --border: rgba(255, 255, 255, 0.08);
+  --border-hover: rgba(255, 255, 255, 0.14);
+  --border-active: rgba(255, 255, 255, 0.20);
+
+  /* ── Spacing (8pt grid) ── */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 40px;
+  --space-6: 48px;
+  --space-7: 56px;
+  --space-8: 72px;
+
+  /* ── Radius ── */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* ── Shadows ── */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.6);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 16px 32px rgba(0, 0, 0, 0.6);
+  --shadow-gold: 0 0 20px var(--gold-glow);
+}
+
+@keyframes god-rays-slow {
+  0% {
+    transform: rotate(0deg) scale(1);
+    opacity: 0.3;
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1.1);
+    opacity: 0.5;
+  }
+
+  100% {
+    transform: rotate(360deg) scale(1);
+    opacity: 0.3;
+  }
+}
+
+@keyframes grain {
+
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+
+  10% {
+    transform: translate(-5%, -10%);
+  }
+
+  30% {
+    transform: translate(3%, -15%);
+  }
+
+  50% {
+    transform: translate(12%, 9%);
+  }
+
+  70% {
+    transform: translate(-3%, 11%);
+  }
+
+  90% {
+    transform: translate(-11%, 1%);
+  }
+}
+
+.cinematic-grain::after {
+  content: "";
+  position: absolute;
+  inset: -200%;
+  background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+  opacity: 0.15;
+  pointer-events: none;
+  animation: grain 8s steps(10) infinite;
+  z-index: 50;
+}
+
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface-1: var(--surface-1);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-danger: var(--danger);
+  --color-success: var(--success);
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-playfair);
+}
+
+/* ==============================================
+   Base Styles
+   ============================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--text-secondary);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ==============================================
+   Typography Tokens — 2 fonts, fixed roles
+   Serif = Display / Headlines only
+   Sans = Everything else (UI, body, nav, buttons)
+   ============================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-playfair), Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.12;
+  color: var(--text-primary);
+}
+
+/* ── Display 1: Hero emphasis ("Every Soul") ── */
+.typo-display-1 {
+  font-family: var(--font-playfair), Georgia, serif;
+  font-size: clamp(44px, 12vw, 84px);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  font-weight: 500;
+}
+
+/* ── Display 2: Hero secondary ("A place for") ── */
+.typo-display-2 {
+  font-family: var(--font-playfair), Georgia, serif;
+  font-size: clamp(28px, 7vw, 56px);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+}
+
+/* ── Headline: Section titles ── */
+.typo-headline {
+  font-family: var(--font-playfair), Georgia, serif;
+  font-size: clamp(28px, 5vw, 48px);
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  font-weight: 500;
+}
+
+/* ── Body: Paragraph text ── */
+.typo-body {
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-size: clamp(16px, 1.1vw, 18px);
+  line-height: 1.6;
+  letter-spacing: 0;
+  font-weight: 400;
+}
+
+/* ── Caption: Badges, meta, timestamps ── */
+.typo-caption {
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-size: clamp(12px, 0.9vw, 14px);
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+}
+
+/* ── Button: CTAs ── */
+.typo-button {
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-size: clamp(14px, 1vw, 16px);
+  letter-spacing: 0.01em;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+h3 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+p {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+/* ==============================================
+   Selection
+   ============================================== */
+
+::selection {
+  background: var(--accent);
+  color: #1a1400;
+}
+
+/* ==============================================
+   Scrollbar
+   ============================================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface-1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-hover);
+}
+
+/* ==============================================
+   Focus Styles
+   ============================================== */
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ==============================================
+   Animations
+   ============================================== */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse-glow {
+
+  0%,
+  100% {
+    box-shadow: 0 0 20px rgba(246,207,75, 0.1);
+  }
+
+  50% {
+    box-shadow: 0 0 30px rgba(246,207,75, 0.2);
+  }
+}
+
+/* ==============================================
+   Base Aesthetic Polish
+   ============================================== */
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 8s linear infinite;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+/* ==============================================
+   Utility Classes
+   ============================================== */
+
+.mask-image-gradient-r {
+  -webkit-mask-image: linear-gradient(to right, black 80%, transparent 100%);
+  mask-image: linear-gradient(to right, black 80%, transparent 100%);
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.glass {
+  background: rgba(10, 10, 10, 0.7);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.card {
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(800px circle at var(--mouse-x) var(--mouse-y), rgba(255, 255, 255, 0.06), transparent 40%);
+  opacity: 0;
+  transition: opacity 0.5s;
+  pointer-events: none;
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+.card:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* ==============================================
+   Button Styles
+   ============================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: var(--radius-lg);
+  transition: all 0.2s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #1a1400;
+}
+
+.btn-primary:hover {
+  background: var(--accent-hover);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-glow);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+}
+
+.btn-secondary:hover {
+  background: var(--surface-2);
+  border-color: var(--border-hover);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text-secondary);
+}
+
+.btn-ghost:hover {
+  background: var(--surface-2);
+  color: var(--text-primary);
+}
+
+/* ==============================================
+   Form Styles
+   ============================================== */
+
+.input {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  color: var(--text-primary);
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.input::placeholder {
+  color: var(--text-muted);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-muted);
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* ==============================================
+   Badge Styles
+   ============================================== */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: var(--radius-xl);
+  background: var(--surface-2);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+}
+
+.badge-accent {
+  background: var(--accent-muted);
+  color: var(--accent);
+  border-color: transparent;
+}
+
+/* ==============================================
+   Luxury Utilities (Top 0.1% Polish)
+   ============================================== */
+
+.text-glow {
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+}
+
+.hover-magnetic {
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.hover-magnetic:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 15px 40px -10px rgba(246,207,75, 0.25);
+}
+
+.animate-spin-slow {
+  animation: spin 12s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ==============================================
+   Pray Button Micro-Interaction
+   ============================================== */
+
+@keyframes prayPulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(255, 230, 109, 0.4);
+  }
+
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px 10px rgba(255, 230, 109, 0);
+  }
+
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(255, 230, 109, 0);
+  }
+}
+
+.animate-pray-pulse {
+  animation: prayPulse 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+/* ==============================================
+   Tab Styles
+   ============================================== */
+
+.tab-underline {
+  position: relative;
+}
+
+.tab-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.tab-underline.active::after,
+.tab-underline:hover::after {
+  transform: scaleX(1);
+}
+
+/* ==============================================
+   Mobile Sticky Prayer Bar
+   ============================================== */
+
+.mobile-sticky-prayer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  padding: 0.75rem 1.5rem;
+  background: rgba(0, 0, 0, 0.95);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+@media (min-width: 768px) {
+  .mobile-sticky-prayer {
+    display: none;
+  }
+}
+
+/* ==============================================
+   Journey Path Cards
+   ============================================== */
+
+.journey-card {
+  background: var(--surface-1);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 1.5rem;
+  padding: 2.5rem;
+  transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.journey-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.journey-card:hover {
+  border-color: rgba(255, 230, 109, 0.15);
+  transform: translateY(-4px);
+  box-shadow: 0 20px 60px -15px rgba(255, 230, 109, 0.1);
+}
+
+.journey-card:hover::before {
+  transform: scaleX(1);
+}
+
+/* ==============================================
+   Content Tile
+   ============================================== */
+
+.content-tile {
+  background: var(--surface-1);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 1.25rem;
+  padding: 2rem;
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.content-tile:hover {
+  background: var(--surface-2);
+  border-color: rgba(255, 255, 255, 0.08);
+  transform: translateY(-2px);
+}
+
+/* ==============================================
+   Button System — Premium consistency
+   ============================================== */
+
+/* ==============================================
+   Button System — Premium consistency
+   ============================================== */
+
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 52px;
+  padding: 0 22px;
+  background: var(--gold-button);
+  color: #000000;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  border: none;
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.btn-gold:hover {
+  background: var(--gold-hover);
+  color: #000000;
+  /* Ensure text stays black */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 24px rgba(255, 216, 77, 0.25);
+  /* Premium glow */
+}
+
+.btn-gold:active {
+  transform: scale(0.98) translateY(0);
+  box-shadow: none;
+}
+
+.btn-glass {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 52px;
+  padding: 0 22px;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-primary);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  border: 1px solid var(--border-hover);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.btn-glass:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--border-active);
+  color: var(--text-primary);
+  /* Ensure text stays white */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn-glass:active {
+  transform: scale(0.98) translateY(0);
+}
+
+/* ==============================================
+   Floating Particles Animation — cinematic dust
+   ============================================== */
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0) translateX(0);
+    opacity: 0.15;
+  }
+
+  25% {
+    transform: translateY(-25px) translateX(4px);
+    opacity: 0.45;
+  }
+
+  50% {
+    transform: translateY(-40px) translateX(-5px);
+    opacity: 0.2;
+  }
+
+  75% {
+    transform: translateY(-18px) translateX(7px);
+    opacity: 0.35;
+  }
+}
+
+/* ==============================================
+   Scrollbar Hide (for carousels)
+   ============================================== */
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* ==============================================
+   Premium Number Transition
+   ============================================== */
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==============================================
+   Accessibility — Respect reduced motion
+   ============================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ==============================================
+   Soul State Engine
+   ============================================== */
+
+.soul-state-engine[data-soul-state="peaceful"] {
+  --soul-color: #F6CF4B;
+  --soul-intensity: 0.5;
+}
+
+.soul-state-engine[data-soul-state="joyous"] {
+  --soul-color: #F6CF4B;
+  --soul-intensity: 1.0;
+}
+
+.soul-state-engine[data-soul-state="anxious"] {
+  --soul-color: #60A5FA;
+  --soul-intensity: 0.8;
+}
+
+.soul-state-engine[data-soul-state="heavy"] {
+  --soul-color: #F87171;
+  --soul-intensity: 0.9;
+}
+
+.soul-state-engine[data-soul-state="compassionate"] {
+  --soul-color: #F87171;
+  --soul-intensity: 0.8;
+}
+
+.soul-color-text {
+  color: var(--soul-color);
+  transition: color 0.5s ease;
+}
+
+/* ==============================================
+   3D Utilities
+   ============================================== */
+
+.translate-z-negative-10 { transform: translateZ(-10px); }
+.translate-z-20 { transform: translateZ(20px); }
+.translate-z-30 { transform: translateZ(30px); }
+.translate-z-40 { transform: translateZ(40px); }
+.translate-z-100 { transform: translateZ(100px); }
+.translate-z-150 { transform: translateZ(150px); }
+.translate-z-negative-200 { transform: translateZ(-200px); }
+.translate-z-negative-500 { transform: translateZ(-500px); }

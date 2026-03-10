@@ -1,0 +1,237 @@
+// This is your Prisma schema file
+// Learn more: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ===========================================
+// Prayer Wall Models
+// ===========================================
+
+model PrayerRequest {
+  id          String   @id @default(cuid())
+  title       String   @db.VarChar(80)
+  body        String   @db.VarChar(1200)
+  category    Category
+  country     String?  @db.VarChar(100)
+  anonymous   Boolean  @default(false)
+  email       String?  @db.VarChar(255) // Optional for follow-up
+  emailHash   String?  @unique           // Hashed email for dedup
+  status      Status   @default(PENDING)
+  prayedCount Int      @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  interactions PrayerInteraction[]
+  reports      Report[]
+
+  @@index([status, createdAt])
+  @@index([category])
+}
+
+enum Category {
+  HEALING
+  FAMILY
+  FINANCES
+  GUIDANCE
+  SALVATION
+  PEACE
+  RELATIONSHIPS
+  WORK
+  OTHER
+}
+
+enum Status {
+  PENDING
+  APPROVED
+  HIDDEN
+  DELETED
+}
+
+model PrayerInteraction {
+  id              String        @id @default(cuid())
+  prayerRequestId String
+  ipHash          String        // Hashed IP to prevent duplicates
+  createdAt       DateTime      @default(now())
+
+  prayerRequest PrayerRequest @relation(fields: [prayerRequestId], references: [id], onDelete: Cascade)
+
+  @@unique([prayerRequestId, ipHash])
+  @@index([prayerRequestId])
+}
+
+model Report {
+  id              String       @id @default(cuid())
+  prayerRequestId String
+  reason          ReportReason
+  message         String?      @db.VarChar(500)
+  ipHash          String
+  status          ReportStatus @default(PENDING)
+  createdAt       DateTime     @default(now())
+  reviewedAt      DateTime?
+  reviewedBy      String?
+
+  prayerRequest PrayerRequest @relation(fields: [prayerRequestId], references: [id], onDelete: Cascade)
+
+  @@index([status])
+  @@index([prayerRequestId])
+}
+
+enum ReportReason {
+  SPAM
+  INAPPROPRIATE
+  HATE_SPEECH
+  PERSONAL_INFO
+  OFF_TOPIC
+  OTHER
+}
+
+enum ReportStatus {
+  PENDING
+  REVIEWED
+  ACTIONED
+  DISMISSED
+}
+
+// ===========================================
+// Admin Models
+// ===========================================
+
+model AdminUser {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  name         String?
+  role         Role     @default(MODERATOR)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  lastLoginAt  DateTime?
+
+  auditLogs AuditLog[]
+
+  @@index([email])
+}
+
+enum Role {
+  ADMIN
+  MODERATOR
+}
+
+model AuditLog {
+  id          String   @id @default(cuid())
+  adminUserId String
+  action      String   @db.VarChar(100)
+  entityType  String   @db.VarChar(50)
+  entityId    String?
+  details     Json?
+  ipAddress   String?
+  createdAt   DateTime @default(now())
+
+  adminUser AdminUser @relation(fields: [adminUserId], references: [id])
+
+  @@index([adminUserId])
+  @@index([createdAt])
+}
+
+// ===========================================
+// Newsletter / Email Models
+// ===========================================
+
+model NewsletterSubscriber {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  emailHash     String    @unique
+  status        SubStatus @default(PENDING)
+  confirmedAt   DateTime?
+  unsubscribedAt DateTime?
+  source        String?   @db.VarChar(50) // e.g., "footer", "donate-thankyou"
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  @@index([status])
+}
+
+enum SubStatus {
+  PENDING
+  CONFIRMED
+  UNSUBSCRIBED
+}
+
+// ===========================================
+// Content Models
+// ===========================================
+
+model Devotional {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  title       String   @db.VarChar(200)
+  excerpt     String   @db.VarChar(500)
+  content     String   @db.Text
+  scripture   String   @db.VarChar(100)  // e.g., "John 3:16-17"
+  scriptureText String @db.Text
+  category    String   @db.VarChar(50)
+  author      String?  @db.VarChar(100)
+  publishedAt DateTime?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([slug])
+  @@index([category])
+  @@index([publishedAt])
+}
+
+model ReadingPlan {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  title       String   @db.VarChar(200)
+  description String   @db.VarChar(500)
+  duration    Int      // Days
+  category    String   @db.VarChar(50)
+  publishedAt DateTime?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  days ReadingPlanDay[]
+
+  @@index([slug])
+}
+
+model ReadingPlanDay {
+  id            String @id @default(cuid())
+  readingPlanId String
+  dayNumber     Int
+  title         String @db.VarChar(200)
+  content       String @db.Text
+  scripture     String @db.VarChar(100)
+  scriptureText String @db.Text
+
+  readingPlan ReadingPlan @relation(fields: [readingPlanId], references: [id], onDelete: Cascade)
+
+  @@unique([readingPlanId, dayNumber])
+  @@index([readingPlanId])
+}
+
+// ===========================================
+// SEO Topic Pages
+// ===========================================
+
+model TopicPage {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  title       String   @db.VarChar(200)
+  metaTitle   String   @db.VarChar(70)
+  metaDescription String @db.VarChar(160)
+  content     String   @db.Text
+  scripture   String?  @db.VarChar(100)
+  publishedAt DateTime?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([slug])
+}

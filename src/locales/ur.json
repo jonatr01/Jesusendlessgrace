@@ -1,0 +1,607 @@
+{
+    "common": {
+        "nav": {
+            "home": "ہوم",
+            "media": "میڈیا",
+            "grow": "نشوونما",
+            "pray": "دعا",
+            "bible": "بائبل",
+            "gospel": "انجیل",
+            "about": "ہمارے بارے میں",
+            "impact": "اثر",
+            "community": "کمیونٹی",
+            "legacy": "وراثت",
+            "memorial": "یادگار",
+            "stream": "بہاؤ",
+            "altar": "مذبح",
+            "hubs": "مراکز",
+            "dashboard": "ڈیش بورڈ",
+            "give": "عطیہ"
+        },
+        "footer": {
+            "mission": "دعا، کلام، اور کمیونٹی کے ذریعے یسوع کے لامتناہی فضل کا تجربہ کریں۔",
+            "rights": "جملہ حقوق محفوظ ہیں۔ نورِ عیسیٰ۔"
+        }
+    },
+    "hero": {
+        "badge": "آج آن لائن روحیں",
+        "title_top": "آپ",
+        "title_bottom": "معروف تھے",
+        "subtitle": "آپ کے تلاش کرنے سے بہت پہلے۔ آپ کی سرگوشی سے بہت پہلے۔ آپ کو اس نے پیار کیا جس نے آپ کو بنایا۔",
+        "btn_experience": "یسوع کا تجربہ کریں",
+        "btn_pray": "دعا کے لیے کہیں"
+    },
+    "media": {
+        "hero_badge": "نمایاں پروڈکشن",
+        "hero_title_top": "تصویری",
+        "hero_title_bottom": "کلام",
+        "hero_subtitle": "سینماٹک کہانی سنانے، گہری تعلیم اور فضائی عبادت کے ذریعے انجیل کا تجربہ کریں جو جدید روح تک پہنچنے کے لیے ڈیزائن کی گئی ہے۔",
+        "btn_watch_latest": "تازہ ترین دیکھیں",
+        "btn_library_details": "لائبریری کی تفصیلات",
+        "library_title": "میڈیا لائبریری",
+        "library_subtitle": "ہر روحانی کیفیت کے لیے منتخب کردہ سینماٹک تجربات۔",
+        "cta_title": "کبھی نہ بھولیں ایک <br /><span class=\"italic text-[#FFE600]\">مکاشفہ</span>",
+        "cta_subtitle": "خصوصی سینماٹک تعلیمات اور نئی تمثیلوں تک پہلی رسائی حاصل کرنے کے لیے ہمارے اندرونی حلقے میں شامل ہوں۔",
+        "btn_get_access": "خصوصی رسائی حاصل کریں",
+        "modal_initializing": "سینماٹک اسٹریم شروع ہو رہی ہے",
+        "modal_connecting": "ماسٹر پیس سرور سے جڑ رہا ہے...",
+        "categories": {
+            "all": "تمام",
+            "parables": "سینماٹک تمثیلیں",
+            "teachings": "گہری تعلیمات",
+            "worship": "روحانی ماحول کی عبادت",
+            "interviews": "انٹرویو"
+        },
+        "soundscapes_title": "مقدس آوازیں",
+        "soundscapes_subtitle": "دعا اور مراقبہ کے لیے اعلیٰ معیار کا روحانی ماحول۔",
+        "label_soul_focus": "روح کا مرکز",
+        "label_foundation": "کلامی بنیاد",
+        "label_reveal": "مکاشفہ کے پیچھے",
+        "btn_listen": "ابھی سنیں",
+        "stats": {
+            "views": "عالمی مشاہدات",
+            "listeners": "سرگرم سامعین"
+        }
+    },
+    "dashboard": {
+        "hero_badge": "اندرونی عبادت گاہ",
+        "greeting": "سلامتی آپ کے ساتھ ہو،",
+        "subtitle": "آپ کی روحانی رفتار بڑھ رہی ہے۔",
+        "date_label": "آج کی تاریخ",
+        "label_soul_state": "روح کی حالت",
+        "label_ai_recommended": "مصنوعی ذہانت کی سفارش کردہ",
+        "label_recently": "حال ہی میں",
+        "label_rhythm": "مقدس ترتیب",
+        "label_distillation": "روحانی نچوڑ",
+        "label_threads": "شفاعت کے دھاگے",
+        "soul_state_labels": {
+            "peaceful": "قلبی سکون",
+            "seeking_rest": "سکون کی تلاش",
+            "spirit_strength": "روحانی قوت",
+            "radiant_grace": "نورانی فضل",
+            "compassionate": "پیکرِ شفقت"
+        },
+        "stats": {
+            "amens": "کمیونٹی آمین",
+            "insights": "روحانی بصیرت",
+            "plans": "مکمل منصوبے",
+            "xp": "اکیڈمی XP"
+        },
+        "roadmap": {
+            "title": "سفر کا روڈ میپ",
+            "subtitle": "نصاب کے ذریعے آپ کا بصری راستہ۔",
+            "steps": {
+                "start": "پہلا سامنا",
+                "grace": "فضل کی بنیاد",
+                "intercess": "گہری شفاعت",
+                "legacy": "ورثہ کا علمبردار"
+            }
+        },
+        "academy": {
+            "badge": "Grace Academy",
+            "title": "Grace Academy",
+            "stage": "Foundation Stage",
+            "hero_title": "The Path of Grace",
+            "hero_subtitle": "پیروکار کی زندگی میں مہارت حاصل کرنے کے لیے ایک ہدایت یافتہ، سنیما سفر۔ ایک وقت میں ایک قدم۔",
+            "xp_label": "اکیڈمی XP",
+            "lessons_completed": "اسباق مکمل ہو گئے",
+            "back_to_grow": "گرو کی طرف واپس",
+            "cta_title": "اپنا پہلا بیج حاصل کریں",
+            "cta_subtitle": "بنیادی سطح کو مکمل کریں اور 'فضل کا بیج' ڈیجیٹل سرٹیفکیٹ حاصل کریں۔",
+            "btn_next": "اگلا سبق",
+            "level_foundation_title": "بنیاد",
+            "level_foundation_desc": "انجیل کی کہانی کے جوہر میں مہارت حاصل کریں۔",
+            "level_rhythms_title": "روزانہ کی ترتیب",
+            "level_rhythms_desc": "یسوع کے ساتھ چلنے کا ایک طریقہ قائم کرنا۔",
+            "level_mission_title": "مشن",
+            "level_mission_desc": "دوسروں کے ساتھ روشنی بانٹنا۔",
+            "final_commission": "شاگردی کا مشن",
+            "node_story": "The Gospel Story",
+            "node_cross": "Understanding the Cross",
+            "node_decision": "Making the Choice",
+            "node_prayer": "Talking with God",
+            "node_word": "Reading the Word",
+            "node_community": "Walking Together",
+            "node_purpose": "Your New Identity",
+            "node_share": "Being a Witness",
+            "node_commission": "The Great Commission",
+            "locked_label": "Path Sealed",
+            "final_commission_subtitle": "THE END IS ONLY THE BEGINNING",
+            "achievements_label": "Your Achievements"
+        },
+        "orbit": {
+            "title": "شفاعت کا مدار",
+            "partners_waiting": "3 شراکت دار منتظر ہیں"
+        },
+        "quote": "آپ کل کی نسبت آج خدا کے زیادہ قریب ہیں۔ کوشش جاری رکھیں۔",
+        "btn_keep_going": "جاری رکھیں",
+        "reflections": {
+            "title": "روحانی عکاسی",
+            "empty": "آپ کا عکاسی جریدہ <br /> آپ کے پہلے اندراج کا منتظر ہے۔",
+            "btn_start": "جرنلنگ شروع کریں",
+            "view_all": "تمام بصیرتیں دیکھیں"
+        },
+        "urgency_label": "عالمی فوری ضرورت",
+        "weather_label": "روحانی موسم",
+        "weather_regions": {
+            "north": "شمالی بہاؤ",
+            "south": "جنوبی نبض",
+            "east": "مشرقی لہر",
+            "west": "مغربی ہوائیں"
+        },
+        "winds_label": "شفاعت کی ہوائیں",
+        "flow_direction": "بہاؤ کی سمت",
+        "intensity": "شدت"
+    },
+    "newsletter": {
+        "hero_badge": "اندرونی حلقہ",
+        "hero_title": "الہی بصیرت",
+        "hero_subtitle": "سینماٹک تمثیلیں، گہری تعلیمات، اور ہمارے عمیق مقدس تجربات تک پہلی رسائی حاصل کرنے کے لیے سبسکرائب کریں۔",
+        "placeholder": "اپنا ای میل پتہ درج کریں...",
+        "btn_subscribe": "تجلیات کو سبسکرائب کریں",
+        "success_title": "اب آپ اندرونی حلقے کا حصہ ہیں۔",
+        "success_subtitle": "اگلے سینماٹک مقابلے کے لیے اپنے ان باکس کو چیک کریں۔",
+        "btn_back": "ہوم پیج پر واپس جائیں",
+        "expect_title": "کیا توقع رکھیں",
+        "expect_subtitle": "سطح سے پرے کی بصیرت",
+        "expect_item1_title": "خاموش تمثیلیں",
+        "expect_item1_desc": "مختصر کہانیاں جو روزمرہ کے خلفشار میں خدا کے دل کو ظاہر کرتی ہیں۔",
+        "expect_item2_title": "الہیاتی گہرائی",
+        "expect_item2_desc": "انجیل کی خالص حقیقت کو تلاش کرنے کے لیے شور و غل کو ختم کرنا۔",
+        "expect_item3_title": "عالمی شفاعت",
+        "expect_item3_desc": "مظلوم اور دکھی کمیونٹیز سے دعا کی فوری ضروریات۔",
+        "commitment_title": "ایک مقدس نیت",
+        "commitment_desc": "ہم آپ کی ڈیجیٹل جگہ کو آپ کی روحانی جگہ کی طرح اہمیت دیتے ہیں۔ کوئی فضول بات نہیں۔ صرف خالص اور ہدف شدہ فضل۔ آپ کا ڈیٹا ایک مقدس امانت کے طور پر محفوظ ہے۔",
+        "commitment_feat1": "محفوظ پروٹوکول",
+        "commitment_feat2": "ایک کلک پر ان سبسکرائب کریں"
+    },
+    "bible": {
+        "hero_badge": "زندہ لفظ",
+        "hero_title_top": "پڑھیں",
+        "hero_title_bottom": "صحیفے",
+        "hero_subtitle": "بائبل خدا کا آپ کے نام محبت کا خط ہے۔ زندہ، فعال، اور آپ کی زندگی کو اندر سے باہر بدلنے کے قابل۔",
+        "votd_badge": "آج کی آیت",
+        "btn_share": "آیت شیئر کریں",
+        "copied": "کاپی ہو گیا!",
+        "trek_title": "40 روزہ سفر",
+        "trek_subtitle": "اپنے ایمان کو جڑ پکڑنے، اپنی طاقت بنانے، اور مسیح میں اپنا مقصد دریافت کرنے کے لیے چالیس دن۔",
+        "label_perpetual_peace": "ابدی سکون",
+        "label_meditation_mode": "مراقبہ کا موڈ",
+        "label_soul_resonance": "روحانی گونج",
+        "label_grace_pulse": "فیض کی دھڑکن",
+        "btn_unfold": "سچائی کھولیں",
+        "btn_meditate": "مراقبہ شروع کریں",
+        "btn_reflection": "مکمل سوچ بچار",
+        "archive_title": "الہی آرکائیو",
+        "archive_subtitle": "عمیق صحیفے کے مراقبہ کے لیے مربوط ریڈر۔",
+        "btn_focus": "توجہ کا موڈ",
+        "label_living_word": "زندہ کلام",
+        "label_whisper": "روح کی سرگوشی",
+        "label_intensity": "فضائی شدت",
+        "external_title": "مطالعہ کے بیرونی اوزار",
+        "deep_dive": "AI ڈیپ ڈائیو",
+        "how_to_read": {
+            "title": "کیسے پڑھیں",
+            "subtitle": "خدا کے کلام سے جڑنے میں آپ کی مدد کے لیے سادہ نکات۔",
+            "tip1_title": "پہلے دعا کریں",
+            "tip1_text": "روح القدس سے دعا کریں کہ وہ آپ کی آنکھیں اور دل کھول دے جو وہ آپ سے کہنا چاہتا ہے۔",
+            "tip2_title": "چھوٹے سے شروع کریں",
+            "tip2_text": "آپ کو گھنٹوں پڑھنے کی ضرورت نہیں ہے۔ دن میں صرف 5-10 منٹ آپ کی زندگی بدل سکتے ہیں۔",
+            "tip3_title": "سوالات پوچھیں",
+            "tip3_text": " پوچھیں: یہ خدا کے بارے میں کیا کہتا ہے؟ یہ میرے بارے میں کیا کہتا ہے؟ میں اسے کس طرح لاگو کر سکتا ہوں؟"
+        },
+        "quote_heb412": "کیونکہ خدا کا کلام زندہ اور مؤثر اور ہر ایک دو دھاری تلوار سے زیادہ تیز ہے...",
+        "versions": {
+            "en": "انگریزی معیاری ورژن",
+            "ar": "وین ڈائک (عربی)",
+            "fa": "آج کا فارسی ورژن",
+            "ur": "اردو جیو ورژن"
+        }
+    },
+    "impact": {
+        "hero_badge": "عالمی تموج",
+        "hero_title": "فضل کا لامتناہی تموج",
+        "hero_subtitle": "انجیل کی تبدیلی کی طاقت کا مشاہدہ کریں کیونکہ یہ قوموں کو چھوتی ہے، دلوں کو شفا دیتی ہے، اور عالمی کلیسیا کو متحد کرتی ہے۔",
+        "stats": {
+            "souls": "تک رسائی حاصل کرنے والی روحیں",
+            "amens": "سرگوشی میں آمین",
+            "nations": "متاثرہ اقوام"
+        },
+        "map": {
+            "title": "Real-time Intercession Ripple",
+            "desc": "Witness the light of Christ spreading across every continent. Every pulse represents a soul reached, a heart changed, or a prayer answered in real-time.",
+            "join": "Join the Ripple",
+            "legend_persecuted": "Persecuted Strength",
+            "legend_new_believer": "New Believer",
+            "legend_active_prayer": "Active Prayer",
+            "legend_urgent": "Urgent Need"
+        },
+        "pillars": {
+            "intercession_title": "Global Intercession",
+            "intercession_desc": "Join thousands in real-time prayer for the most urgent needs on earth.",
+            "intercession_stat": "12,402 Active",
+            "grace_title": "Grace Points",
+            "grace_desc": "Your contributions directly fund Bibles for the unreached.",
+            "grace_stat": "85,200 Distributed",
+            "moments_title": "Divine Moments",
+            "moments_desc": "Visual testimonies of lives transformed by the Gospel this week.",
+            "moments_stat": "432 New This Week"
+        },
+        "cta": {
+            "title_top": "Be Part of the",
+            "title_accent": "Global Ripple",
+            "desc": "Your presence on this platform is not an accident. Join the movement of grace that is transforming the world.",
+            "btn_support": "Support Global Missions",
+            "btn_community": "Explore Circles"
+        }
+    },
+    "about": {
+        "hero_badge": "Our Story · Our Mission",
+        "hero_title_top": "Grace Without",
+        "hero_title_accent": "Boundaries",
+        "hero_subtitle": "What started as a small prayer has become a global ministry — creating free resources to help every soul encounter the endless love of Jesus.",
+        "stats": {
+            "impacted": "Lives Impacted",
+            "countries": "Countries",
+            "prayers": "Prayers Shared",
+            "free": "Always Free"
+        },
+        "timeline": {
+            "badge": "The Journey",
+            "title": "Timeline of Grace",
+            "item1_title": "The First Prayer",
+            "item1_desc": "A humble beginning in a small room, where the vision for Jesus Endless Grace was born through fervent prayer and a desire to reach the digital world.",
+            "item2_title": "A Global Reach",
+            "item2_desc": "Amidst global uncertainty, our platform reached its first 10,000 unique souls, providing hope and scripture in multiple languages.",
+            "item3_title": "The Prayer Wall",
+            "item3_desc": "Launched the interactive prayer wall, creating a digital sanctuary where believers from 150+ countries join together in intercession.",
+            "item4_title": "Endless Horizons",
+            "item4_desc": "Expanding into high-fidelity spiritual growth resources and deep gospel encounters, dedicated to the next generation of followers."
+        },
+        "global": {
+            "badge": "Global Impact",
+            "title_top": "Grace Without",
+            "title_accent": "Geographic Boundaries",
+            "desc": "From the bustling streets of Tokyo to the quiet villages of the Atlas Mountains, the light of Jesus is reaching every corner of the earth. Our digital platform serves as a bridge, bringing the hope of the Gospel to those who have never heard it.",
+            "nations": "Nations Reached",
+            "languages": "Languages Spoken"
+        },
+        "purpose": {
+            "badge": "The Purpose",
+            "title_top": "Making the Gospel",
+            "title_accent": "Compelling to Every Soul",
+            "desc1": "Jesus Endless Grace exists to bridge the gap between human brokenness and divine love. We believe that God's grace is not merely a concept, but a living reality available to everyone.",
+            "desc2": "In a world full of noise and religious complexity, we strive for simplicity: the simple, stunning truth that you are loved beyond measure by your Creator.",
+            "free_always": "Everything we create is free. Always.",
+            "foundation_badge": "Our Foundation",
+            "foundation_title": "Rooted in Prayer, Driven by Grace."
+        },
+        "vision": {
+            "title": "A Letter from the Heart",
+            "quote": "My only goal in this life is that one more person knows they are truly and endlessly loved by God. This platform is not a business, it is an offering. A digital seed sown into the harvest of souls.",
+            "visionary": "The Visionary",
+            "signature": "Endless Grace"
+        },
+        "beliefs": {
+            "badge": "Core Foundations",
+            "title": "What We Believe",
+            "bible_title": "The Bible",
+            "bible_desc": "God's inspired, authoritative word — our ultimate guide for faith and life.",
+            "one_god_title": "One God",
+            "one_god_desc": "Existing eternally in three persons: Father, Son, and Holy Spirit.",
+            "jesus_title": "Jesus Christ",
+            "jesus_desc": "Fully God and fully man. Born of a virgin, crucified, risen, and coming again.",
+            "salvation_title": "Salvation",
+            "salvation_desc": "A free gift from God, received by faith in Jesus Christ alone — not by works.",
+            "church_title": "The Church",
+            "church_desc": "The global body of believers united in love and mission to the world."
+        },
+        "cta": {
+            "title_top": "Join the",
+            "title_accent": "Mission",
+            "desc": "Whether through the prayer wall, sharing the gospel, or financial support — you are a vital part of what God is doing.",
+            "btn_support": "Support Our Work",
+            "btn_contact": "Get in Touch"
+        }
+    },
+    "pray": {
+        "hero_badge": "Live · Global Prayer Wall",
+        "hero_title_top": "You Are",
+        "hero_title_accent": "Not Alone",
+        "hero_subtitle": "Thousands of believers from every nation lift their voices together. Share your burden — and carry someone else's.",
+        "btn_submit": "Submit a Prayer",
+        "btn_see_requests": "See Requests",
+        "stats": {
+            "lifted": "Prayers Lifted",
+            "nations": "Nations",
+            "people": "People Praying",
+            "unceasing": "Unceasing Prayer"
+        },
+        "partner": {
+            "title": "Intercessory Orbits",
+            "desc": "You are currently connected to the global network. Pulse indicates a direct intercession happening now.",
+            "btn": "Find a Prayer Partner"
+        },
+        "tabernacle": {
+            "title": "The Global Tabernacle",
+            "desc": "Enter the high-fidelity immersive space for deep, focused intercession.",
+            "btn": "Enter Tabernacle"
+        },
+        "wall": {
+            "badge": "Community Prayer Wall",
+            "title_top": "Carry Each Other's",
+            "title_accent": "Burdens",
+            "btn_add": "Add Request",
+            "btn_load_more": "Load More Prayers",
+            "praying": "people praying",
+            "btn_pray": "Pray",
+            "btn_prayed": "Prayed ✓"
+        },
+        "how": {
+            "badge": "How It Works",
+            "title": "Simple. Safe. Powerful.",
+            "step1_title": "Share Anonymously",
+            "step1_desc": "Submit your prayer request privately. We review every submission before it appears on the wall.",
+            "step2_title": "Global Community Prays",
+            "step2_desc": "Believers from over 143 nations see your request and pray specifically for you, by name.",
+            "step3_title": "Safe & Moderated",
+            "step3_desc": "All content is reviewed. Your identity is protected. We take your vulnerability seriously."
+        },
+        "cta": {
+            "title": "Your Prayer Matters",
+            "desc": "Whatever you're carrying — grief, fear, hope, longing — bring it here. This community will stand with you.",
+            "btn": "Share Your Request"
+        }
+    },
+    "donate": {
+        "hero_badge": "Kingdom Builders",
+        "hero_title_top": "Invest in",
+        "hero_title_accent": "Eternity",
+        "hero_subtitle": "Your generosity is a bridge for souls to cross from darkness into light. Everything we do starts with your heart.",
+        "toggle_monthly": "Monthly",
+        "toggle_one_time": "One-Time",
+        "impact_label": "Select Your Impact",
+        "other_placeholder": "Other",
+        "monthly_impact": "Your gift of <strong>${amount}/mo</strong> provides resources for <strong>{count}</strong> new believers every month.",
+        "btn_give": "Give ${amount} {period}",
+        "period_monthly": "Monthly",
+        "period_one_time": "",
+        "secure_checkout": "Secure Checkout",
+        "encrypted": "256-bit Encrypted",
+        "impact": {
+            "reach_title": "Global Reach",
+            "reach_desc": "Your giving helps us reach millions of people in over 190 countries with the Gospel.",
+            "creation_title": "Content Creation",
+            "creation_desc": "Producing high-quality devotionals, videos, and Bible resources for free distribution.",
+            "ministry_title": "Prayer Ministry",
+            "ministry_desc": "Supporting our 24/7 prayer wall and responding to broken hearts with hope."
+        },
+        "verse": "God loves a cheerful giver.",
+        "verse_ref": "2 Corinthians 9:7"
+    },
+    "gospel": {
+        "hero_badge": "حاکمانہ بیانیہ",
+        "hero_title": "انجیل",
+        "hero_subtitle": "ہر چہرے کے پیچھے اشتیاق کی ایک کہانی ہے۔ امید اور مخلصی کا پیغام دریافت کریں جو سب کچھ بدل دیتا ہے۔",
+        "sections": {
+            "monumental_broken": "ٹوٹ پھوٹ",
+            "monumental_broken_sub": "A world in shadow, a heart apart",
+            "monumental_sacrifice": "قربانی",
+            "monumental_sacrifice_sub": "The bridge of blood, the path of peace",
+            "monumental_victory": "فتح",
+            "monumental_victory_sub": "The stone is rolled, the silence broken",
+            "monumental_risen": "زندہ",
+            "monumental_risen_sub": "وہ ہمیشہ کے لیے زندہ ہے",
+            "fall_poetic": "ہر چہرے کے پیچھے اشتیاق کی ایک کہانی ہے۔ ہم ایک ایسی خاموشی محسوس کرتے ہیں جسے کامیابی نہیں بھر سکتی، اور ایک ایسا خالی پن جسے تعلقات نہیں پاٹ سکتے۔ یہ ایک ایسے دل کا گہرا روحانی درد ہے جو اپنے خالق سے الگ ہو گیا ہے - ٹوٹ پھوٹ کا ایک ایسا سایہ جسے ہمیں اکیلے اٹھانے کے لیے نہیں بنایا گیا تھا۔",
+            "redemption_poetic": "خدا نے دور سے ہماری ٹوٹ پھوٹ کو نہیں دیکھا۔ یسوع میں، اس نے ہمارے سائے میں قدم رکھا۔ اس نے ہمارے گناہ کا بوجھ اور ہمارے درد کی کسک اپنے اوپر لے لی۔ ایک کھردری لکڑی پر، وہ پل بن گیا - مرا تاکہ ہم جی سکیں، وہ قرض ادا کیا جسے ہم کبھی نہیں چکا سکتے تھے، تاکہ ہم مکمل آزادی میں چل سکیں۔",
+            "restoration_poetic": "قبر کو انجام ہونا تھا، لیکن یسوع کے لیے، یہ محض ایک دہلیز تھی۔ جب وہ مردوں میں سے جی اٹھا، تو وہ صرف زندہ نہیں رہا؛ بلکہ وہ جیت گیا۔ اس نے موت کی زنجیریں توڑ دیں اور ثابت کر دیا کہ محبت گور سے زیادہ طاقتور ہے۔ اس کی فتح یہ وعدہ ہے کہ کوئی بھی اندھیرا اتنا گہرا نہیں کہ اس کی روشنی وہاں تک نہ پہنچ سکے۔"
+        },
+        "btn_learn_more": "انجیل کے بارے میں مزید جانیں",
+        "btn_accept_jesus": "آج یسوع کو قبول کریں",
+        "reflection": {
+            "title": "آگے بڑھنے سے پہلے،",
+            "subtitle": "اپنے دل کی سنیں۔",
+            "quote": "خاموش ہو جاؤ اور جان لو کہ میں ہی خدا ہوں۔",
+            "pause": "توقف",
+            "breathe": "سانس لیں",
+            "reflect": "غور و فکر"
+        },
+        "testimonies_title": "فضل کی آوازیں",
+        "testimonies_subtitle": "تبدیلی کی حقیقی کہانیاں",
+        "decision_title": "فیصلہ",
+        "abc_steps": {
+            "a_title": "اعتراف",
+            "a_desc": "اعتراف کریں کہ آپ نے گناہ کیا ہے - کہ آپ خدا کے بجائے اپنی مرضی سے جی رہے ہیں۔ یہ شرمندگی کے بارے میں نہیں ہے، بلکہ ایمانداری کے بارے میں ہے۔",
+            "b_title": "ایمان",
+            "b_desc": "ایمان لائیں کہ یسوع آپ کے گناہوں کے لیے مرا اور دوبارہ جی اٹھا۔ بھروسہ رکھیں کہ اس کی قربانی آپ کے ہر کام کو ڈھانپنے کے لیے کافی ہے۔",
+            "c_title": "عہد",
+            "c_desc": "یسوع کی پیروی کے لیے اپنی زندگی وقف کریں۔ یہ مذہب نہیں، بلکہ ایک تعلق ہے۔ یہ قوانین نہیں، بلکہ ایک زندہ خداوند ہے جو آپ کے ساتھ چلے گا۔"
+        },
+        "simple_beginning": "ایک سادہ آغاز",
+        "simple_prayer": "یسوع، میں آپ پر بھروسہ کرتا ہوں۔ میرا ماضی معاف کریں۔ میرا مستقبل سنواریں۔ میں آج آپ کی زندگی کو قبول کرتا ہوں۔",
+        "btn_i_prayed": "میں نے یہ دعا کی",
+        "whats_next": "آگے کیا؟",
+        "whats_next_items": {
+            "prayer_wall_title": "دعائیہ دیوار میں شامل ہوں",
+            "prayer_wall_desc": "آپ اکیلے نہیں ہیں۔ اپنا دل ایک عالمی کمیونٹی کے ساتھ شیئر کریں۔",
+            "grow_daily_title": "روزانہ بڑھیں",
+            "grow_daily_desc": "اپنا 40 روزہ سفر شروع کریں اور روزانہ کی نصیحتوں میں غوطہ لگائیں۔",
+            "sacred_library_title": "مقدس لائبریری",
+            "sacred_library_desc": "اعلیٰ درجے کے مطالعہ کی گائیڈز اور حفاظتی وسائل تک رسائی حاصل کریں۔"
+        },
+        "decision": {
+            "hero_badge": "ایک مقدس سفر",
+            "hero_title": "آپ کا فیصلہ",
+            "hero_subtitle": "قدم بہ قدم، آئیے دریافت کریں کہ یسوع کی پیروی کا کیا مطلب ہے۔ یہ دل کا سفر ہے، جسے آپ اپنی رفتار سے طے کرتے ہیں۔",
+            "step_label": "قدم",
+            "part_prefix": "حصہ",
+            "part_of": "کا",
+            "btn_back": "واپس",
+            "btn_continue": "سفر جاری رکھیں",
+            "btn_complete": "میرا سفر مکمل ہو گیا",
+            "step1": {
+                "title": "آپ روحانی طور پر کہاں ہیں؟",
+                "text": "کوئی غلط جواب نہیں ہے۔ ہر شخص کہیں نہ کہیں سے شروع کرتا ہے۔ شاید آپ تجسس میں ہیں، شاید آپ تکلیف میں ہیں، شاید آپ کسی نئی چیز کے لیے تیار ہیں۔ یہاں سب کا خیر مقدم ہے۔",
+                "option1": "میں متجسس ہوں — میں مزید جاننا چاہتا ہوں",
+                "option2": "میرا ایمان تھا، لیکن اب پیچھے ہٹ گیا ہوں",
+                "option3": "میں مقصد اور سکون کی تلاش میں ہوں",
+                "option4": "میرا ایمان ہے، لیکن میں مزید گہرائی میں جانا چاہتا ہوں"
+            },
+            "step2": {
+                "title": "آپ کس چیز کی تلاش میں ہیں؟",
+                "text": "اندرونی طور پر، ہم سب کسی نہ کسی چیز کی تلاش میں ہیں۔ آج آپ کو یہاں کیا لایا ہے؟",
+                "peace": "سکون",
+                "peace_desc": "میں بے چینی اور خوف سے نجات چاہتا ہوں",
+                "purpose": "مقصد",
+                "purpose_desc": "میں جاننا چاہتا ہوں کہ میں یہاں کیوں ہوں",
+                "forgiveness": "معافی",
+                "forgiveness_desc": "میں گناہ اور شرمندگی کا وہ بوجھ اٹھائے ہوئے ہوں جسے اتار نہیں سکتا",
+                "love": "محبت",
+                "love_desc": "میں واقعی جانا اور قبول کیا جانا چاہتا ہوں",
+                "hope": "امید",
+                "hope_desc": "میں امید کھو چکا ہوں اور مجھے کسی سہارے کی ضرورت ہے",
+                "community": "کمیونٹی",
+                "community_desc": "میں تنہائی سے تھک گیا ہوں"
+            },
+            "step3": {
+                "title": "یسوع کون ہے؟",
+                "text1": "وہ صرف ایک تاریخی شخصیت نہیں ہے۔ وہ صرف ایک اچھا استاد نہیں ہے۔ وہ وہ ہے جس نے آپ کی ہر اس غلطی کو پہلے ہی جان لیا تھا جو آپ کبھی کریں گے — اور پھر بھی آپ کے لیے مرنے کا انتخاب کیا۔",
+                "verse": "مگر خدا اپنی محبت کی خوبی ہم پر یوں ظاہر کرتا ہے کہ جب ہم گنہگار ہی تھے تو مسیح ہماری خاطر مرا۔",
+                "cite": "رومیوں 5: 8",
+                "text2": "صلیب پر، یسوع نے ہر گناہ، ہر شرم، اور ہر قسم کی ٹوٹ پھوٹ کو اپنے اوپر لے لیا — تاکہ آپ کو معاف کیا جائے اور آپ نئے بن سکیں۔ تین دن بعد، وہ مردوں میں سے جی اٹھا، اور ہمیشہ کے لیے موت کو شکست دے دی۔",
+                "text3": "وہ آج زندہ ہے۔ اور وہ آپ کو نئی زندگی کی پیشکش کر رہا ہے۔"
+            },
+            "step4": {
+                "title": "فضل کیا ہے؟",
+                "text1": "فضل کا مطلب وہ چیز حاصل کرنا ہے جس کے آپ حقدار نہیں تھے۔ نجات اچھے اعمال کا صلہ نہیں ہے — یہ ایک تحفہ ہے، جو ایک ایسے خدا کی طرف سے مفت دیا گیا ہے جو آپ سے بے انتہا محبت کرتا ہے۔",
+                "verse": "کیونکہ تمہیں ایمان کے وسیلہ سے فضل ہی سے نجات ملی ہے اور یہ تمہاری طرف سے نہیں۔ یہ خدا کی بخشش ہے۔",
+                "cite": "افسیوں 2: 8",
+                "text2": "آپ کو پہلے اپنی زندگی صاف کرنے کی ضرورت نہیں ہے۔ آپ کو \"کافی اچھا\" ہونے کی ضرورت نہیں ہے۔ آپ کو بس ویسا ہی آنا ہے جیسے آپ ہیں۔",
+                "admit_bold": "اعتراف کریں",
+                "admit_text": "کہ آپ کو خدا کی ضرورت ہے — کہ آپ خود کو نہیں بچا سکتے۔",
+                "believe_bold": "ایمان لائیں",
+                "believe_text": "کہ یسوع آپ کے گناہوں کے لیے مرا اور دوبارہ جی اٹھا۔",
+                "commit_bold": "عہد کریں",
+                "commit_text": "کہ آپ اپنی زندگی اس کی پیروی کے لیے وقف کریں گے — مکمل طور پر نہیں، بلکہ جی جان سے۔"
+            },
+            "step5": {
+                "title": "آپ کا اگلا قدم",
+                "text1": "اگر آپ کے دل میں کچھ ہلچل ہو رہی ہے — اگر آپ کو محسوس ہو رہا ہے کہ خدا آپ کو پکار رہا ہے — تو اسے نظر انداز نہ کریں۔ یہ آپ کی زندگی کا سب سے اہم لمحہ ہو سکتا ہے۔",
+                "prayer": "اے خداوند یسوع، میں اعتراف کرتا ہوں کہ میں آپ سے الگ زندگی گزار رہا ہوں۔ میں نے گناہ کیا ہے، اور میں خود کو نہیں بچا سکتا۔ میں ایمان رکھتا ہوں کہ آپ میرے گناہوں کے لیے صلیب پر مرے اور دوبارہ جی اٹھے۔ آج، میں اپنی پرانی زندگی سے تائب ہوتا ہوں اور آپ پر بھروسہ کرتا ہوں۔ میرے دل میں تشریف لائیں۔ میرے نجات دہندہ اور میرے خداوند بنیں۔ میں اپنی زندگی آپ کے سپرد کرتا ہوں۔",
+                "amen": "آمین۔",
+                "rejoice": "اگر آپ نے یہ دعا کی اور پورے دل سے مانی، تو آسمانی فرشتے اس وقت خوشی منا رہے ہیں۔",
+                "resource1_title": "بائبل پڑھیں",
+                "resource1_desc": "یوحنا کی انجیل سے شروع کریں۔",
+                "resource2_title": "دعائیہ دیوار میں شامل ہوں",
+                "resource2_desc": "اپنا دل ہماری کمیونٹی کے ساتھ شیئر کریں۔",
+                "resource3_title": "چرچ تلاش کریں",
+                "resource3_desc": "خدا سے دعا کریں کہ وہ آپ کو کسی کمیونٹی تک لے جائے۔",
+                "resource4_title": "بپتسمہ پر غور کریں",
+                "resource4_desc": "مسیح میں آپ کی نئی زندگی کی علامت۔"
+            }
+        }
+    },
+    "altar": {
+        "hero_badge": "ابدی شعلہ",
+        "hero_title": "عالمی مذبح",
+        "hero_subtitle": "آپ اکیلے عبادت نہیں کر رہے ہیں۔ اس متحدہ مقدس جگہ میں دنیا بھر کے ہزاروں لوگوں کے ساتھ اپنی روح کو ہم آہنگ کریں۔",
+        "labels": {
+            "souls": "ہم آہنگ روحیں",
+            "intensity": "عبادت کی شدت",
+            "hold_amen": "آمین کہنے کے لیے دبائے رکھیں",
+            "atmo_peace": "گہرا سکون",
+            "atmo_joy": "خود مختار خوشی",
+            "atmo_fire": "مقدس آگ",
+            "atmo_spirit": "نرم روح"
+        }
+    },
+    "stream": {
+        "hero_badge": "حقیقی وقت کا نبوی بہاؤ",
+        "hero_title": "الہی بہاؤ",
+        "hero_subtitle": "حقیقی وقت میں آشکار ہونے والی ہم آہنگ بصیرتیں اور عالمی اثرات۔ بادشاہت کی دھڑکن کا تجربہ کریں۔",
+        "labels": {
+            "intensity": "روحانی شدت",
+            "synced": "ہم آہنگ روحیں",
+            "morning": "صبح کا من",
+            "echo": "عالمی بازگشت"
+        },
+        "atmosphere_title": "نبوی فضا"
+    },
+    "community": {
+        "hero_badge": "مشترکہ عبادت گاہ",
+        "hero_title": "الہی حلقے",
+        "hero_subtitle": "اتحاد میں طاقت تلاش کرنا۔ دنیا بھر کے بھائیوں و بہنوں کے ساتھ نمو کے مخصوص حلقوں کو تلاش کریں۔",
+        "circles_title": "مخصوص حلقوں کو دریافت کریں",
+        "btn_enter": "حلقے میں داخل ہوں"
+    },
+    "outreach": {
+        "hero_badge": "بادشاہت کے مشن",
+        "hero_title": "تزویراتی اثر",
+        "hero_subtitle": "فضل کی فرنٹ لائنوں پر موجود لوگوں کی حمایت کرنا۔ مشکل ترین مقامات پر توجہ مکوز کرنے والے تزویراتی مشن۔",
+        "btn_support": "پروجیکٹ کی حمایت کریں"
+    },
+    "hubs": {
+        "hero_badge": "مقامی موجودگی",
+        "hero_title": "کلیسیائی مراکز",
+        "hero_subtitle": "اپنا قبیلہ تلاش کریں۔ اپنے شہر میں مقامی مومنین، زیر زمین حلقوں اور تزویراتی دعا کے مراکز سے جڑیں۔",
+        "safety_title": "حفاظتی پروٹوکول",
+        "safety_desc": "زیادہ خطرے والے علاقوں کے تمام مراکز اینڈ ٹو اینڈ انکرپٹڈ کوآرڈینیٹ ماسکنگ کا استعمال کرتے ہیں۔ درست مقامات صرف پاسبانی تصدیق کے بعد شیئر کیے جاتے ہیں۔",
+        "btn_verify": "تصدیق کروائیں",
+        "btn_request": "رسائی کی درخواست کریں",
+        "btn_found": "ایک مرکز قائم کریں",
+        "found_subtitle": "ایک مقامی حلقہ شروع کریں"
+    },
+    "legacy": {
+        "hero_badge": "ابدی ورثہ",
+        "hero_title": "الہی ورثہ کا سکرول",
+        "hero_subtitle": "اپنے روحانی سفر کو ایک ابدی میراث میں تبدیل کریں۔ آپ کا ایمان عظیم ترین تحفہ ہے جو آپ پیچھے چھوڑ سکتے ہیں۔",
+        "items": {
+            "milestone_first_step": {
+                "title": "پہلا قدم",
+                "desc": "آپ نے اپنے سفر کا آغاز سکون کی ایک سادہ دعا سے کیا۔"
+            },
+            "achievement_commitment": {
+                "title": "ترقی کا عزم",
+                "desc": "اپنا پہلا 7 روزہ دعائیہ منصوبہ مکمل کیا: 'افراتفری میں سکون تلاش کرنا'۔"
+            },
+            "impact_ripple": {
+                "title": "شفاعت کی لہر",
+                "desc": "آپ کی دعائیں عالمی لہر میں شامل ہوئیں اور 14 مختلف قوموں کو چھوا۔"
+            },
+            "achievement_knowledge": {
+                "title": "علم کا علمبردار",
+                "desc": "اکیڈمی میں فضل کی بنیادوں میں مہارت حاصل کی۔"
+            },
+            "prophetic_light": {
+                "title": "نور جاری ہے",
+                "desc": "آپ کا روحانی ورثہ آنے والی نسلوں کے لیے محفوظ کیا جا رہا ہے۔"
+            }
+        },
+        "ai_summary_title": "اے آئی روحانی خلاصہ",
+        "ai_summary_text": "آپ فعال ہمدردی کا ورثہ بنا رہے ہیں۔ آپ کا سفر ایک گہرے روحانی سکون سے متعین ہے جسے آپ مسلسل عالمی شفاعت کے ذریعے دوسروں تک پھیلاتے ہیں۔ آپ کی زندگی فضل کی ایک ایسی فریکوئنسی خارج کرتی ہے جو لسانی رکاوٹوں سے بالاتر ہے۔",
+        "btn_share": "ورثہ شیئر کریں",
+        "btn_archive": "سفر کو محفوظ کریں",
+        "cta_title": "اپنی کہانی لکھنا جاری رکھیں۔",
+        "back_to_dashboard": "کمانڈ سینٹر پر واپسی"
+    }
+}

@@ -1,0 +1,1010 @@
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\about\page.tsx
+   16:61  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   28:18  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   76:54  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   97:60  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  112:85  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  244:86  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\altar\page.tsx
+    6:30  warning  'Flame' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               @typescript-eslint/no-unused-vars
+   38:13  warning  't' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          @typescript-eslint/no-unused-vars
+   41:11  warning  'mouseX' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     @typescript-eslint/no-unused-vars
+   42:11  warning  'mouseY' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     @typescript-eslint/no-unused-vars
+   54:12  warning  'isMounted' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  @typescript-eslint/no-unused-vars
+  180:44  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\altar\page.tsx:180:44
+  178 |                             animate={{
+  179 |                                 y: [null, -150],
+> 180 |                                 x: [null, (Math.random() - 0.5) * 60],
+      |                                            ^^^^^^^^^^^^^ Cannot call impure function
+  181 |                                 opacity: [0, 0.6, 0]
+  182 |                             }}
+  183 |                             transition={{ duration: 10 + Math.random() * 20, repeat: Infinity, ease: "linear" }}                                                 react-hooks/purity
+  183:58  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\altar\page.tsx:183:58
+  181 |                                 opacity: [0, 0.6, 0]
+  182 |                             }}
+> 183 |                             transition={{ duration: 10 + Math.random() * 20, repeat: Infinity, ease: "linear" }}
+      |                                                          ^^^^^^^^^^^^^ Cannot call impure function
+  184 |                             className="absolute w-2 h-2 rounded-full blur-[2px]"
+  185 |                             style={{
+  186 |                                 backgroundColor: activeAtmo.color,         react-hooks/purity
+  187:42  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\altar\page.tsx:187:42
+  185 |                             style={{
+  186 |                                 backgroundColor: activeAtmo.color,
+> 187 |                                 left: `${Math.random() * 100}%`,
+      |                                          ^^^^^^^^^^^^^ Cannot call impure function
+  188 |                                 top: `${Math.random() * 100 + 20}%`
+  189 |                             }}
+  190 |                         />                                                                                                                react-hooks/purity
+  188:41  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\altar\page.tsx:188:41
+  186 |                                 backgroundColor: activeAtmo.color,
+  187 |                                 left: `${Math.random() * 100}%`,
+> 188 |                                 top: `${Math.random() * 100 + 20}%`
+      |                                         ^^^^^^^^^^^^^ Cannot call impure function
+  189 |                             }}
+  190 |                         />
+  191 |                     ))}                                                                                                                              react-hooks/purity
+  199:99  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\altar\page.tsx:199:99
+  197 |                         <motion.div
+  198 |                             key={node.id}
+> 199 |                             initial={{ scale: 0, opacity: 0, x: `${node.x}%`, y: `${node.y}%`, z: Math.random() * 200 - 100 }}
+      |                                                                                                   ^^^^^^^^^^^^^ Cannot call impure function
+  200 |                             animate={{
+  201 |                                 scale: [1, 4, 1],
+  202 |                                 opacity: [0, 0.5, 0],  react-hooks/purity
+  203:40  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\altar\page.tsx:203:40
+  201 |                                 scale: [1, 4, 1],
+  202 |                                 opacity: [0, 0.5, 0],
+> 203 |                                 z: [0, Math.random() * 300, 100],
+      |                                        ^^^^^^^^^^^^^ Cannot call impure function
+  204 |                                 boxShadow: `0:0 80px ${node.color}50`
+  205 |                             }}
+  206 |                             exit={{ opacity: 0 }}                                                                                        react-hooks/purity
+  217:17  error    A control must be associated with a text label                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  jsx-a11y/control-has-associated-label
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\api\checkout\stripe\route.ts
+  12:26  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  39:21  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\api\webhooks\stripe\route.ts
+  18:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\bible\page.tsx
+    6:15   warning  'Search' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      @typescript-eslint/no-unused-vars
+    6:23   warning  'Volume2' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     @typescript-eslint/no-unused-vars
+    7:5    warning  'Wind' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/no-unused-vars
+    7:46   warning  'AlignLeft' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-unused-vars
+   12:8    warning  'Image' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       @typescript-eslint/no-unused-vars
+   29:13   warning  't' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  @typescript-eslint/no-unused-vars
+   68:48   error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\bible\page.tsx:68:48
+  66 |                                 animate={{
+  67 |                                     y: [null, -200],
+> 68 |                                     x: [null, (Math.random() - 0.5) * 100],
+     |                                                ^^^^^^^^^^^^^ Cannot call impure function
+  69 |                                     opacity: [0, (Math.random() * 0.4) + 0.1, 0],
+  70 |                                     scale: [0.5, 1.5, 0.5]
+  71 |                                 }}                                                                                                                                                     react-hooks/purity
+   69:51   error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\bible\page.tsx:69:51
+  67 |                                     y: [null, -200],
+  68 |                                     x: [null, (Math.random() - 0.5) * 100],
+> 69 |                                     opacity: [0, (Math.random() * 0.4) + 0.1, 0],
+     |                                                   ^^^^^^^^^^^^^ Cannot call impure function
+  70 |                                     scale: [0.5, 1.5, 0.5]
+  71 |                                 }}
+  72 |                                 transition={{ duration: 15 + Math.random() * 25, repeat: Infinity, ease: "linear" }}                                                                        react-hooks/purity
+   72:62   error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\bible\page.tsx:72:62
+  70 |                                     scale: [0.5, 1.5, 0.5]
+  71 |                                 }}
+> 72 |                                 transition={{ duration: 15 + Math.random() * 25, repeat: Infinity, ease: "linear" }}
+     |                                                              ^^^^^^^^^^^^^ Cannot call impure function
+  73 |                                 className={`absolute rounded-full blur-[1px] transition-colors duration-1000 ${isFocusMode ? "bg-[#F6CF4B]" : "bg-white"}`}
+  74 |                                 style={{
+  75 |                                     width: Math.random() * 4 + 1 + 'px',  react-hooks/purity
+   75:44   error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\bible\page.tsx:75:44
+  73 |                                 className={`absolute rounded-full blur-[1px] transition-colors duration-1000 ${isFocusMode ? "bg-[#F6CF4B]" : "bg-white"}`}
+  74 |                                 style={{
+> 75 |                                     width: Math.random() * 4 + 1 + 'px',
+     |                                            ^^^^^^^^^^^^^ Cannot call impure function
+  76 |                                     height: Math.random() * 4 + 1 + 'px',
+  77 |                                     left: `${Math.random() * 100}%`,
+  78 |                                     top: `${Math.random() * 100}%`,                    react-hooks/purity
+   76:45   error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\bible\page.tsx:76:45
+  74 |                                 style={{
+  75 |                                     width: Math.random() * 4 + 1 + 'px',
+> 76 |                                     height: Math.random() * 4 + 1 + 'px',
+     |                                             ^^^^^^^^^^^^^ Cannot call impure function
+  77 |                                     left: `${Math.random() * 100}%`,
+  78 |                                     top: `${Math.random() * 100}%`,
+  79 |                                     transform: `translateZ(${isFocusMode ? Math.random() * 200 + 100 : Math.random() * -200}px)`                                              react-hooks/purity
+   77:46   error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\bible\page.tsx:77:46
+  75 |                                     width: Math.random() * 4 + 1 + 'px',
+  76 |                                     height: Math.random() * 4 + 1 + 'px',
+> 77 |                                     left: `${Math.random() * 100}%`,
+     |                                              ^^^^^^^^^^^^^ Cannot call impure function
+  78 |                                     top: `${Math.random() * 100}%`,
+  79 |                                     transform: `translateZ(${isFocusMode ? Math.random() * 200 + 100 : Math.random() * -200}px)`
+  80 |                                 }}                                                   react-hooks/purity
+   78:45   error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\bible\page.tsx:78:45
+  76 |                                     height: Math.random() * 4 + 1 + 'px',
+  77 |                                     left: `${Math.random() * 100}%`,
+> 78 |                                     top: `${Math.random() * 100}%`,
+     |                                             ^^^^^^^^^^^^^ Cannot call impure function
+  79 |                                     transform: `translateZ(${isFocusMode ? Math.random() * 200 + 100 : Math.random() * -200}px)`
+  80 |                                 }}
+  81 |                             />                                                                                              react-hooks/purity
+   79:76   error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\bible\page.tsx:79:76
+  77 |                                     left: `${Math.random() * 100}%`,
+  78 |                                     top: `${Math.random() * 100}%`,
+> 79 |                                     transform: `translateZ(${isFocusMode ? Math.random() * 200 + 100 : Math.random() * -200}px)`
+     |                                                                            ^^^^^^^^^^^^^ Cannot call impure function
+  80 |                                 }}
+  81 |                             />
+  82 |                         ))}                                                                                                             react-hooks/purity
+   79:104  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\bible\page.tsx:79:104
+  77 |                                     left: `${Math.random() * 100}%`,
+  78 |                                     top: `${Math.random() * 100}%`,
+> 79 |                                     transform: `translateZ(${isFocusMode ? Math.random() * 200 + 100 : Math.random() * -200}px)`
+     |                                                                                                        ^^^^^^^^^^^^^ Cannot call impure function
+  80 |                                 }}
+  81 |                             />
+  82 |                         ))}                                                                                react-hooks/purity
+  167:51   warning  'idx' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         @typescript-eslint/no-unused-vars
+  238:67   error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\bible\page.tsx:238:67
+  236 |                                     key={i}
+  237 |                                     animate={{ height: ["20%", "100%", "40%"] }}
+> 238 |                                     transition={{ duration: 0.8 + Math.random(), repeat: Infinity }}
+      |                                                                   ^^^^^^^^^^^^^ Cannot call impure function
+  239 |                                     className="w-1 bg-[#F6CF4B] rounded-full"
+  240 |                                 />
+  241 |                             ))}                                                                                                   react-hooks/purity
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\community\page.tsx
+    8:36   warning  'Video' is defined but never used                                @typescript-eslint/no-unused-vars
+  228:33   error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  228:194  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  228:217  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  228:243  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\contact\page.tsx
+    8:26  warning  'MapPin' is defined but never used              @typescript-eslint/no-unused-vars
+    8:34  warning  'Send' is defined but never used                @typescript-eslint/no-unused-vars
+    9:33  warning  'Star' is defined but never used                @typescript-eslint/no-unused-vars
+   10:5   warning  'Globe2' is defined but never used              @typescript-eslint/no-unused-vars
+   10:20  warning  'Clock' is defined but never used               @typescript-eslint/no-unused-vars
+  170:45  error    A control must be associated with a text label  jsx-a11y/control-has-associated-label
+  183:45  error    A control must be associated with a text label  jsx-a11y/control-has-associated-label
+  215:41  error    A control must be associated with a text label  jsx-a11y/control-has-associated-label
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\dashboard\page.tsx
+    3:31  warning  'ReactNode' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           @typescript-eslint/no-unused-vars
+    4:18  warning  'AnimatePresence' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     @typescript-eslint/no-unused-vars
+    7:44  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/no-explicit-any
+   70:5   warning  'Clock' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               @typescript-eslint/no-unused-vars
+   73:5   warning  'Settings' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            @typescript-eslint/no-unused-vars
+   74:5   warning  'Bell' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                @typescript-eslint/no-unused-vars
+   75:5   warning  'User' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                @typescript-eslint/no-unused-vars
+   80:5   warning  'MousePointer2' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       @typescript-eslint/no-unused-vars
+   81:5   warning  'Volume2' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             @typescript-eslint/no-unused-vars
+   82:5   warning  'Info' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                @typescript-eslint/no-unused-vars
+  108:64  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/no-explicit-any
+  116:60  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/no-explicit-any
+  130:9   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\dashboard\page.tsx:130:9
+  128 |         })).reverse().slice(0, 3);
+  129 |
+> 130 |         setStats({
+      |         ^^^^^^^^ Avoid calling setState() directly within an effect
+  131 |             prayersAmened: amenedCount,
+  132 |             reflectionsCount: Object.keys(reflections).length,
+  133 |             plansCompleted: completedPlans.length,  react-hooks/set-state-in-effect
+  162:8   warning  React Hook useEffect has missing dependencies: 't.dashboard.soul_state_labels.compassionate', 't.dashboard.soul_state_labels.peaceful', 't.dashboard.soul_state_labels.radiant_grace', 't.dashboard.soul_state_labels.seeking_rest', and 't.dashboard.soul_state_labels.spirit_strength'. Either include them or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    react-hooks/exhaustive-deps
+  164:31  warning  'setIntercessionWinds' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       @typescript-eslint/no-unused-vars
+  169:26  warning  'setUrgencyLevel' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            @typescript-eslint/no-unused-vars
+  174:65  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/no-explicit-any
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\donate\page.tsx
+    4:8    warning  'Link' is defined but never used                    @typescript-eslint/no-unused-vars
+    7:17   warning  'Check' is defined but never used                   @typescript-eslint/no-unused-vars
+    7:39   warning  'Sparkles' is defined but never used                @typescript-eslint/no-unused-vars
+    7:49   warning  'CreditCard' is defined but never used              @typescript-eslint/no-unused-vars
+   12:7    warning  'STRIPE_SECRET' is assigned a value but never used  @typescript-eslint/no-unused-vars
+   24:18   error    Unexpected any. Specify a different type            @typescript-eslint/no-explicit-any
+  109:54   error    Unexpected any. Specify a different type            @typescript-eslint/no-explicit-any
+  130:64   error    Unexpected any. Specify a different type            @typescript-eslint/no-explicit-any
+  159:95   error    Unexpected any. Specify a different type            @typescript-eslint/no-explicit-any
+  195:41   error    A control must be associated with a text label      jsx-a11y/control-has-associated-label
+  291:105  error    Unexpected any. Specify a different type            @typescript-eslint/no-explicit-any
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\gospel\decision\page.tsx
+    6:74   warning  'ChevronRight' is defined but never used                                                                             @typescript-eslint/no-unused-vars
+    6:98   warning  'ShieldCheck' is defined but never used                                                                              @typescript-eslint/no-unused-vars
+    6:111  warning  'Flame' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+    6:118  warning  'Stars' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+   12:22   error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+  223:30   error    Use "@ts-expect-error" instead of "@ts-ignore", as "@ts-ignore" will do nothing if the following line is error-free  @typescript-eslint/ban-ts-comment
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\gospel\page.tsx
+    7:17  warning  'ChevronDown' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                @typescript-eslint/no-unused-vars
+    8:15  warning  'Flame' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      @typescript-eslint/no-unused-vars
+    8:22  warning  'Globe' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      @typescript-eslint/no-unused-vars
+    8:36  warning  'Play' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       @typescript-eslint/no-unused-vars
+    8:42  warning  'Shield' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     @typescript-eslint/no-unused-vars
+   18:89  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               @typescript-eslint/no-explicit-any
+   31:74  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               @typescript-eslint/no-explicit-any
+   69:28  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\gospel\page.tsx:69:28
+  67 |                     className="absolute w-1 h-1 rounded-full bg-[#F6CF4B] blur-[2px]"
+  68 |                     initial={{
+> 69 |                         x: Math.random() * (typeof window !== 'undefined' ? window.innerWidth : 1000),
+     |                            ^^^^^^^^^^^^^ Cannot call impure function
+  70 |                         y: Math.random() * (typeof window !== 'undefined' ? window.innerHeight : 1000) + 1000,
+  71 |                         opacity: 0,
+  72 |                         scale: Math.random() * 2,  react-hooks/purity
+   70:28  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\gospel\page.tsx:70:28
+  68 |                     initial={{
+  69 |                         x: Math.random() * (typeof window !== 'undefined' ? window.innerWidth : 1000),
+> 70 |                         y: Math.random() * (typeof window !== 'undefined' ? window.innerHeight : 1000) + 1000,
+     |                            ^^^^^^^^^^^^^ Cannot call impure function
+  71 |                         opacity: 0,
+  72 |                         scale: Math.random() * 2,
+  73 |                     }}                                                                 react-hooks/purity
+   72:32  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\gospel\page.tsx:72:32
+  70 |                         y: Math.random() * (typeof window !== 'undefined' ? window.innerHeight : 1000) + 1000,
+  71 |                         opacity: 0,
+> 72 |                         scale: Math.random() * 2,
+     |                                ^^^^^^^^^^^^^ Cannot call impure function
+  73 |                     }}
+  74 |                     animate={{
+  75 |                         y: [null, -100],                                                                                                                           react-hooks/purity
+   77:39  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\gospel\page.tsx:77:39
+  75 |                         y: [null, -100],
+  76 |                         opacity: [0, 0.4, 0],
+> 77 |                         scale: [null, Math.random() * 3],
+     |                                       ^^^^^^^^^^^^^ Cannot call impure function
+  78 |                     }}
+  79 |                     transition={{
+  80 |                         duration: 10 + Math.random() * 20,                                                                                                                                                   react-hooks/purity
+   80:40  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\gospel\page.tsx:80:40
+  78 |                     }}
+  79 |                     transition={{
+> 80 |                         duration: 10 + Math.random() * 20,
+     |                                        ^^^^^^^^^^^^^ Cannot call impure function
+  81 |                         repeat: Infinity,
+  82 |                         ease: "linear",
+  83 |                         delay: Math.random() * 10,                                                                                                                                                              react-hooks/purity
+   83:32  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\gospel\page.tsx:83:32
+  81 |                         repeat: Infinity,
+  82 |                         ease: "linear",
+> 83 |                         delay: Math.random() * 10,
+     |                                ^^^^^^^^^^^^^ Cannot call impure function
+  84 |                     }}
+  85 |                 />
+  86 |             ))}                                                                                                                                                                                                                                react-hooks/purity
+  221:11  warning  's1RotateX' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         @typescript-eslint/no-unused-vars
+  229:11  warning  's2RotateX' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         @typescript-eslint/no-unused-vars
+  252:11  warning  'divineGlowOpacity' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 @typescript-eslint/no-unused-vars
+  295:85  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               @typescript-eslint/no-explicit-any
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\grow\academy\page.tsx
+   39:54   error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          @typescript-eslint/no-explicit-any
+   75:13   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\grow\academy\page.tsx:75:13
+  73 |
+  74 |         if (storedMood === "anxious") {
+> 75 |             setSoulState({ key: "anxious", label: "Seeking Rest", color: "#FFFFFF", intensity: 0.8, secondary: "#FFFFFF" });
+     |             ^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  76 |         } else if (storedMood === "heavy") {
+  77 |             setSoulState({ key: "heavy", label: "Spirit Strength", color: "#FFFFFF", intensity: 0.9, secondary: "#FFFFFF" });
+  78 |         } else if (storedMood === "joyous") {  react-hooks/set-state-in-effect
+  294:53   warning  'lIndex' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                @typescript-eslint/no-unused-vars
+  305:101  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          @typescript-eslint/no-explicit-any
+  489:76   error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          @typescript-eslint/no-explicit-any
+  512:116  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          @typescript-eslint/no-explicit-any
+  579:45   error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   react/no-unescaped-entities
+  579:113  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   react/no-unescaped-entities
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\grow\page.tsx
+    9:11  warning  'Clock' is defined but never used               @typescript-eslint/no-unused-vars
+   15:21  warning  'useCallback' is defined but never used         @typescript-eslint/no-unused-vars
+  120:42  error    Unexpected any. Specify a different type        @typescript-eslint/no-explicit-any
+  626:29  error    A control must be associated with a text label  jsx-a11y/control-has-associated-label
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\grow\plans\[slug]\PlansClientPage.tsx
+   11:16   warning  'Lesson' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         @typescript-eslint/no-unused-vars
+   31:9    error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\grow\plans\[slug]\PlansClientPage.tsx:31:9
+  29 |     // Reset interaction states on lesson change
+  30 |     useEffect(() => {
+> 31 |         setIsPlaying(false);
+     |         ^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  32 |         setAudioProgress(0);
+  33 |         setIsFlipped(false);
+  34 |     }, [activeLessonIndex]);                                                                                                                                                   react-hooks/set-state-in-effect
+   50:20   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\grow\plans\[slug]\PlansClientPage.tsx:50:20
+  48 |     useEffect(() => {
+  49 |         const saved = localStorage.getItem(`plan_progress_${plan.slug}`);
+> 50 |         if (saved) setCompletedDays(JSON.parse(saved));
+     |                    ^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  51 |
+  52 |         const savedReflections = localStorage.getItem(`plan_reflections_${plan.slug}`);
+  53 |         if (savedReflections) setReflections(JSON.parse(savedReflections));  react-hooks/set-state-in-effect
+  245:103  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-explicit-any
+  250:210  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-explicit-any
+  267:147  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            react/no-unescaped-entities
+  275:45   error    A control must be associated with a text label                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             jsx-a11y/control-has-associated-label
+  277:103  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-explicit-any
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\grow\plans\page.tsx
+  125:96  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\grow\topics\[topic]\page.tsx
+    5:10  warning  'notFound' is defined but never used      @typescript-eslint/no-unused-vars
+  149:93  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\hubs\page.tsx
+    6:47   warning  'Plus' is defined but never used                                 @typescript-eslint/no-unused-vars
+    7:19   warning  'Star' is defined but never used                                 @typescript-eslint/no-unused-vars
+    8:5    warning  'PlayCircle' is defined but never used                           @typescript-eslint/no-unused-vars
+   20:72   error    Unexpected any. Specify a different type                         @typescript-eslint/no-explicit-any
+   38:13   warning  't' is assigned a value but never used                           @typescript-eslint/no-unused-vars
+  132:29   error    A control must be associated with a text label                   jsx-a11y/control-has-associated-label
+  258:37   error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  258:164  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  279:75   error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  312:53   error    A control must be associated with a text label                   jsx-a11y/control-has-associated-label
+  316:53   error    A control must be associated with a text label                   jsx-a11y/control-has-associated-label
+  328:53   error    A control must be associated with a text label                   jsx-a11y/control-has-associated-label
+  347:49   error    A control must be associated with a text label                   jsx-a11y/control-has-associated-label
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\impact\page.tsx
+   7:19  warning  'Zap' is defined but never used                   @typescript-eslint/no-unused-vars
+   7:63  warning  'Star' is defined but never used                  @typescript-eslint/no-unused-vars
+   8:33  warning  'MapPin' is defined but never used                @typescript-eslint/no-unused-vars
+   8:41  warning  'Search' is defined but never used                @typescript-eslint/no-unused-vars
+  15:13  warning  't' is assigned a value but never used            @typescript-eslint/no-unused-vars
+  19:11  warning  'heroOpacity' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\learn\lesson\[id]\page.tsx
+  6:21  warning  'useMemo' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\learn\page.tsx
+    6:12  warning  'Shield' is defined but never used      @typescript-eslint/no-unused-vars
+    7:27  warning  'Clock' is defined but never used       @typescript-eslint/no-unused-vars
+   54:13  warning  't' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  185:48  warning  'uIdx' is defined but never used        @typescript-eslint/no-unused-vars
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\legacy\page.tsx
+    3:17   warning  'useState' is defined but never used                             @typescript-eslint/no-unused-vars
+    4:43   warning  'AnimatePresence' is defined but never used                      @typescript-eslint/no-unused-vars
+    7:36   warning  'Share2' is defined but never used                               @typescript-eslint/no-unused-vars
+    8:5    warning  'CheckCircle2' is defined but never used                         @typescript-eslint/no-unused-vars
+    8:26   warning  'Star' is defined but never used                                 @typescript-eslint/no-unused-vars
+    8:44   warning  'PlayCircle' is defined but never used                           @typescript-eslint/no-unused-vars
+    9:14   warning  'Quote' is defined but never used                                @typescript-eslint/no-unused-vars
+   28:13   warning  't' is assigned a value but never used                           @typescript-eslint/no-unused-vars
+   28:16   warning  'language' is assigned a value but never used                    @typescript-eslint/no-unused-vars
+  120:25   error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  120:153  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  208:46   error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\login\page.tsx
+  50:29  error  A control must be associated with a text label                   jsx-a11y/control-has-associated-label
+  65:29  error  A control must be associated with a text label                   jsx-a11y/control-has-associated-label
+  92:66  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\media\page.tsx
+   42:59  warning  'ChevronRight' is defined but never used         @typescript-eslint/no-unused-vars
+   42:85  warning  'Film' is defined but never used                 @typescript-eslint/no-unused-vars
+   42:98  warning  'Mic2' is defined but never used                 @typescript-eslint/no-unused-vars
+   50:7   warning  'CATEGORIES' is assigned a value but never used  @typescript-eslint/no-unused-vars
+   56:61  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+  254:87  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\memorial\page.tsx
+    7:5   warning  'Flame' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             @typescript-eslint/no-unused-vars
+    8:5   warning  'Star' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              @typescript-eslint/no-unused-vars
+    9:5   warning  'Heart' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             @typescript-eslint/no-unused-vars
+   10:5   warning  'Shield' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            @typescript-eslint/no-unused-vars
+   11:5   warning  'Sparkles' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          @typescript-eslint/no-unused-vars
+   13:5   warning  'Info' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              @typescript-eslint/no-unused-vars
+   33:13  warning  't' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/no-unused-vars
+   62:9   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\memorial\page.tsx:62:9
+  60 |             color: "#FFFFFF"
+  61 |         }));
+> 62 |         setRandomLights(lights);
+     |         ^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  63 |     }, []);
+  64 |
+  65 |     const allLights = [...HERO_LIGHTS, ...randomLights];  react-hooks/set-state-in-effect
+   66:11  warning  'filteredLights' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           @typescript-eslint/no-unused-vars
+  151:29  error    A control must be associated with a text label                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                jsx-a11y/control-has-associated-label
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\newsletter\page.tsx
+   6:21  warning  'Send' is defined but never used                @typescript-eslint/no-unused-vars
+   6:40  warning  'Star' is defined but never used                @typescript-eslint/no-unused-vars
+   6:46  warning  'Heart' is defined but never used               @typescript-eslint/no-unused-vars
+   7:42  warning  'MapPin' is defined but never used              @typescript-eslint/no-unused-vars
+  39:65  error    Unexpected any. Specify a different type        @typescript-eslint/no-explicit-any
+  92:49  error    A control must be associated with a text label  jsx-a11y/control-has-associated-label
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\not-found.tsx
+  5:10  warning  'AlertTriangle' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\outreach\page.tsx
+    4:43  warning  'AnimatePresence' is defined but never used     @typescript-eslint/no-unused-vars
+    7:13  warning  'Gift' is defined but never used                @typescript-eslint/no-unused-vars
+    7:19  warning  'Zap' is defined but never used                 @typescript-eslint/no-unused-vars
+    7:24  warning  'ExternalLink' is defined but never used        @typescript-eslint/no-unused-vars
+    7:58  warning  'Calendar' is defined but never used            @typescript-eslint/no-unused-vars
+    8:18  warning  'Heart' is defined but never used               @typescript-eslint/no-unused-vars
+    8:53  warning  'Search' is defined but never used              @typescript-eslint/no-unused-vars
+    8:61  warning  'PlayCircle' is defined but never used          @typescript-eslint/no-unused-vars
+   26:13  warning  't' is assigned a value but never used          @typescript-eslint/no-unused-vars
+  290:45  error    A control must be associated with a text label  jsx-a11y/control-has-associated-label
+  294:45  error    A control must be associated with a text label  jsx-a11y/control-has-associated-label
+  308:41  error    A control must be associated with a text label  jsx-a11y/control-has-associated-label
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\page.tsx
+   5:43  warning  'useSpring' is defined but never used              @typescript-eslint/no-unused-vars
+   7:15  warning  'ArrowDown' is defined but never used              @typescript-eslint/no-unused-vars
+   7:53  warning  'Compass' is defined but never used                @typescript-eslint/no-unused-vars
+   7:76  warning  'Users' is defined but never used                  @typescript-eslint/no-unused-vars
+   7:83  warning  'Mail' is defined but never used                   @typescript-eslint/no-unused-vars
+   8:10  warning  'ShieldCheck' is defined but never used            @typescript-eslint/no-unused-vars
+   8:29  warning  'Star' is defined but never used                   @typescript-eslint/no-unused-vars
+   8:48  warning  'Check' is defined but never used                  @typescript-eslint/no-unused-vars
+  12:8   warning  'SpotlightCard' is defined but never used          @typescript-eslint/no-unused-vars
+  39:7   warning  'TESTIMONIALS' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\pray\page.tsx
+    3:27   warning  'useEffect' is defined but never used                            @typescript-eslint/no-unused-vars
+    6:25   warning  'Users' is defined but never used                                @typescript-eslint/no-unused-vars
+   22:13   warning  't' is assigned a value but never used                           @typescript-eslint/no-unused-vars
+  125:117  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  185:49   error    A control must be associated with a text label                   jsx-a11y/control-has-associated-label
+  193:49   error    A control must be associated with a text label                   jsx-a11y/control-has-associated-label
+  202:45   error    A control must be associated with a text label                   jsx-a11y/control-has-associated-label
+  253:36   error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\pray\partners\page.tsx
+   49:19  warning  'Sparkles' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           @typescript-eslint/no-unused-vars
+   50:16  warning  'ChevronRight' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       @typescript-eslint/no-unused-vars
+   94:48  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\pray\partners\page.tsx:94:48
+  92 |                                 animate={{
+  93 |                                     y: [null, -150],
+> 94 |                                     x: [null, (Math.random() - 0.5) * 60],
+     |                                                ^^^^^^^^^^^^^ Cannot call impure function
+  95 |                                     opacity: [0, 0.4, 0]
+  96 |                                 }}
+  97 |                                 transition={{ duration: 10 + Math.random() * 20, repeat: Infinity, ease: "linear" }}                                                                    react-hooks/purity
+   97:62  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\pray\partners\page.tsx:97:62
+   95 |                                     opacity: [0, 0.4, 0]
+   96 |                                 }}
+>  97 |                                 transition={{ duration: 10 + Math.random() * 20, repeat: Infinity, ease: "linear" }}
+      |                                                              ^^^^^^^^^^^^^ Cannot call impure function
+   98 |                                 className="absolute w-2 h-2 rounded-full blur-[2px]"
+   99 |                                 style={{
+  100 |                                     backgroundColor: i % 2 === 0 ? "#FFFFFF" : "#FFE600",  react-hooks/purity
+  101:46  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\pray\partners\page.tsx:101:46
+   99 |                                 style={{
+  100 |                                     backgroundColor: i % 2 === 0 ? "#FFFFFF" : "#FFE600",
+> 101 |                                     left: `${Math.random() * 100}%`,
+      |                                              ^^^^^^^^^^^^^ Cannot call impure function
+  102 |                                     top: `${Math.random() * 100 + 20}%`
+  103 |                                 }}
+  104 |                             />                                                                                                        react-hooks/purity
+  102:45  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\pray\partners\page.tsx:102:45
+  100 |                                     backgroundColor: i % 2 === 0 ? "#FFFFFF" : "#FFE600",
+  101 |                                     left: `${Math.random() * 100}%`,
+> 102 |                                     top: `${Math.random() * 100 + 20}%`
+      |                                             ^^^^^^^^^^^^^ Cannot call impure function
+  103 |                                 }}
+  104 |                             />
+  105 |                         ))}                                                                                                                      react-hooks/purity
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\pray\submit\page.tsx
+    7:18  warning  'AnimatePresence' is defined but never used                      @typescript-eslint/no-unused-vars
+   88:40  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  115:37  error    A control must be associated with a text label                   jsx-a11y/control-has-associated-label
+  146:41  error    A control must be associated with a text label                   jsx-a11y/control-has-associated-label
+  159:37  error    A control must be associated with a text label                   jsx-a11y/control-has-associated-label
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\privacy\page.tsx
+  65:54  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  65:58  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  65:60  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  65:65  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  65:70  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  65:73  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\resources\page.tsx
+    6:42   warning  'Download' is defined but never used                             @typescript-eslint/no-unused-vars
+    6:52   warning  'ExternalLink' is defined but never used                         @typescript-eslint/no-unused-vars
+  115:43   error    Unexpected any. Specify a different type                         @typescript-eslint/no-explicit-any
+  257:29   error    A control must be associated with a text label                   jsx-a11y/control-has-associated-label
+  305:80   error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  353:138  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\stream\page.tsx
+  6:34  warning  'Bell' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\tabernacle\page.tsx
+   90:11  warning  'mouseX' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         @typescript-eslint/no-unused-vars
+   91:11  warning  'mouseY' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         @typescript-eslint/no-unused-vars
+  236:50  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\tabernacle\page.tsx:236:50
+  234 |                             key={i}
+  235 |                             animate={{
+> 236 |                                 y: [null, -150 - Math.random() * 100],
+      |                                                  ^^^^^^^^^^^^^ Cannot call impure function
+  237 |                                 x: [null, (Math.random() - 0.5) * 80],
+  238 |                                 opacity: [0, 0.7 + Math.random() * 0.3, 0],
+  239 |                                 scale: [0, 1 + Math.random(), 0]                                                                                                        react-hooks/purity
+  237:44  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\tabernacle\page.tsx:237:44
+  235 |                             animate={{
+  236 |                                 y: [null, -150 - Math.random() * 100],
+> 237 |                                 x: [null, (Math.random() - 0.5) * 80],
+      |                                            ^^^^^^^^^^^^^ Cannot call impure function
+  238 |                                 opacity: [0, 0.7 + Math.random() * 0.3, 0],
+  239 |                                 scale: [0, 1 + Math.random(), 0]
+  240 |                             }}                                                                                                                   react-hooks/purity
+  238:52  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\tabernacle\page.tsx:238:52
+  236 |                                 y: [null, -150 - Math.random() * 100],
+  237 |                                 x: [null, (Math.random() - 0.5) * 80],
+> 238 |                                 opacity: [0, 0.7 + Math.random() * 0.3, 0],
+      |                                                    ^^^^^^^^^^^^^ Cannot call impure function
+  239 |                                 scale: [0, 1 + Math.random(), 0]
+  240 |                             }}
+  241 |                             transition={{                                                                                                        react-hooks/purity
+  239:48  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\tabernacle\page.tsx:239:48
+  237 |                                 x: [null, (Math.random() - 0.5) * 80],
+  238 |                                 opacity: [0, 0.7 + Math.random() * 0.3, 0],
+> 239 |                                 scale: [0, 1 + Math.random(), 0]
+      |                                                ^^^^^^^^^^^^^ Cannot call impure function
+  240 |                             }}
+  241 |                             transition={{ 
+  242 |                                 duration: 8 + Math.random() * 12,                                                                                                                react-hooks/purity
+  242:47  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\tabernacle\page.tsx:242:47
+  240 |                             }}
+  241 |                             transition={{ 
+> 242 |                                 duration: 8 + Math.random() * 12, 
+      |                                               ^^^^^^^^^^^^^ Cannot call impure function
+  243 |                                 repeat: Infinity, 
+  244 |                                 ease: "linear",
+  245 |                                 delay: Math.random() * -20 // Start at different times                                                                                                                                          react-hooks/purity
+  245:40  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\tabernacle\page.tsx:245:40
+  243 |                                 repeat: Infinity, 
+  244 |                                 ease: "linear",
+> 245 |                                 delay: Math.random() * -20 // Start at different times
+      |                                        ^^^^^^^^^^^^^ Cannot call impure function
+  246 |                             }}
+  247 |                             className="absolute rounded-full blur-[1px]"
+  248 |                             style={{                                                                                                                                                 react-hooks/purity
+  249:42  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\tabernacle\page.tsx:249:42
+  247 |                             className="absolute rounded-full blur-[1px]"
+  248 |                             style={{ 
+> 249 |                                 left: `${Math.random() * 100}%`, 
+      |                                          ^^^^^^^^^^^^^ Cannot call impure function
+  250 |                                 top: `${Math.random() * 100 + 10}%`,
+  251 |                                 width: `${Math.random() * 3 + 2}px`,
+  252 |                                 height: `${Math.random() * 3 + 2}px`,                                                                                     react-hooks/purity
+  250:41  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\tabernacle\page.tsx:250:41
+  248 |                             style={{ 
+  249 |                                 left: `${Math.random() * 100}%`, 
+> 250 |                                 top: `${Math.random() * 100 + 10}%`,
+      |                                         ^^^^^^^^^^^^^ Cannot call impure function
+  251 |                                 width: `${Math.random() * 3 + 2}px`,
+  252 |                                 height: `${Math.random() * 3 + 2}px`,
+  253 |                                 backgroundColor: Math.random() > 0.5 ? activeAtmosphere.color : '#FFFFFF'                                                     react-hooks/purity
+  251:43  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\tabernacle\page.tsx:251:43
+  249 |                                 left: `${Math.random() * 100}%`, 
+  250 |                                 top: `${Math.random() * 100 + 10}%`,
+> 251 |                                 width: `${Math.random() * 3 + 2}px`,
+      |                                           ^^^^^^^^^^^^^ Cannot call impure function
+  252 |                                 height: `${Math.random() * 3 + 2}px`,
+  253 |                                 backgroundColor: Math.random() > 0.5 ? activeAtmosphere.color : '#FFFFFF'
+  254 |                             }}                                                          react-hooks/purity
+  252:44  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\tabernacle\page.tsx:252:44
+  250 |                                 top: `${Math.random() * 100 + 10}%`,
+  251 |                                 width: `${Math.random() * 3 + 2}px`,
+> 252 |                                 height: `${Math.random() * 3 + 2}px`,
+      |                                            ^^^^^^^^^^^^^ Cannot call impure function
+  253 |                                 backgroundColor: Math.random() > 0.5 ? activeAtmosphere.color : '#FFFFFF'
+  254 |                             }}
+  255 |                         />                                                                                                react-hooks/purity
+  253:50  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\tabernacle\page.tsx:253:50
+  251 |                                 width: `${Math.random() * 3 + 2}px`,
+  252 |                                 height: `${Math.random() * 3 + 2}px`,
+> 253 |                                 backgroundColor: Math.random() > 0.5 ? activeAtmosphere.color : '#FFFFFF'
+      |                                                  ^^^^^^^^^^^^^ Cannot call impure function
+  254 |                             }}
+  255 |                         />
+  256 |                     ))}                                                                                                                                       react-hooks/purity
+  261:17  error    A control must be associated with a text label                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      jsx-a11y/control-has-associated-label
+  303:21  error    A control must be associated with a text label                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      jsx-a11y/control-has-associated-label
+  332:96  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\tabernacle\page.tsx:332:96
+  330 |                             <motion.div
+  331 |                                 key={ripple.id}
+> 332 |                                 initial={{ scale: 0, opacity: 0, y: 150, x: `${ripple.x}%`, z: Math.random() * 200 - 100 }}
+      |                                                                                                ^^^^^^^^^^^^^ Cannot call impure function
+  333 |                                 animate={{
+  334 |                                     scale: [1, 4, 1.5],
+  335 |                                     opacity: [0, 0.5, 0],                                               react-hooks/purity
+  337:72  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\tabernacle\page.tsx:337:72
+  335 |                                     opacity: [0, 0.5, 0],
+  336 |                                     y: -300,
+> 337 |                                     x: [`${ripple.x}%`, `${ripple.x + (Math.random() - 0.5) * 20}%`],
+      |                                                                        ^^^^^^^^^^^^^ Cannot call impure function
+  338 |                                     z: [0, Math.random() * 200, 50],
+  339 |                                     backgroundColor: ripple.color,
+  340 |                                     boxShadow: `0:0 80px ${ripple.color}60`                       react-hooks/purity
+  338:44  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\tabernacle\page.tsx:338:44
+  336 |                                     y: -300,
+  337 |                                     x: [`${ripple.x}%`, `${ripple.x + (Math.random() - 0.5) * 20}%`],
+> 338 |                                     z: [0, Math.random() * 200, 50],
+      |                                            ^^^^^^^^^^^^^ Cannot call impure function
+  339 |                                     backgroundColor: ripple.color,
+  340 |                                     boxShadow: `0:0 80px ${ripple.color}60`
+  341 |                                 }}                                                                          react-hooks/purity
+  415:33  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     react/no-unescaped-entities
+  415:50  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     react/no-unescaped-entities
+  434:59  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\tabernacle\page.tsx:434:59
+  432 |                             key={i}
+  433 |                             animate={isPlaying ? { height: ["20%", "100%", "40%", "90%", "30%"] } : { height: "10%" }}
+> 434 |                             transition={{ duration: 1.2 + Math.random(), repeat: Infinity, ease: "easeInOut" }}
+      |                                                           ^^^^^^^^^^^^^ Cannot call impure function
+  435 |                             className="w-[2px] rounded-full opacity-80"
+  436 |                             style={{ 
+  437 |                                 backgroundColor: activeAtmosphere.color,   react-hooks/purity
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\app\terms\page.tsx
+  17:155  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  17:159  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  17:187  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  17:191  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  17:193  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  17:196  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  17:201  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  17:205  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  17:432  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  17:437  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  22:245  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  22:253  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  22:324  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  22:330  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\components\academy\BadgeOverlay.tsx
+  15:40  warning  'badgeId' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\components\layout\Footer.tsx
+    4:8   warning  'Image' is defined but never used               @typescript-eslint/no-unused-vars
+    5:10  warning  'Heart' is defined but never used               @typescript-eslint/no-unused-vars
+    5:17  warning  'Globe' is defined but never used               @typescript-eslint/no-unused-vars
+    5:31  warning  'Mail' is defined but never used                @typescript-eslint/no-unused-vars
+    6:10  warning  'motion' is defined but never used              @typescript-eslint/no-unused-vars
+  120:33  error    A control must be associated with a text label  jsx-a11y/control-has-associated-label
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\components\layout\Navbar.tsx
+   25:16  warning  'direction' is assigned a value but never used  @typescript-eslint/no-unused-vars
+   70:66  error    Unexpected any. Specify a different type        @typescript-eslint/no-explicit-any
+  153:55  error    Unexpected any. Specify a different type        @typescript-eslint/no-explicit-any
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\components\learn\LessonEngine.tsx
+    5:18  warning  'AnimatePresence' is defined but never used      @typescript-eslint/no-unused-vars
+    6:20  warning  'ArrowRight' is defined but never used           @typescript-eslint/no-unused-vars
+    7:21  warning  'useSearchParams' is defined but never used      @typescript-eslint/no-unused-vars
+   28:50  warning  'title' is defined but never used                @typescript-eslint/no-unused-vars
+   36:12  warning  'heartsLoss' is assigned a value but never used  @typescript-eslint/no-unused-vars
+   43:24  warning  'type' is defined but never used                 @typescript-eslint/no-unused-vars
+  195:43  warning  'isUsed' is assigned a value but never used      @typescript-eslint/no-unused-vars
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\components\portal\DivineGuide.tsx
+    6:5   warning  'MessageSquare' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               @typescript-eslint/no-unused-vars
+    6:55  warning  'BookOpen' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    @typescript-eslint/no-unused-vars
+    7:36  warning  'HeartIcon' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-unused-vars
+   33:12  warning  'auraIntensity' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      @typescript-eslint/no-unused-vars
+   33:27  warning  'setAuraIntensity' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   @typescript-eslint/no-unused-vars
+   52:17  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\components\portal\DivineGuide.tsx:52:17
+  50 |         if (isOpen && messages.length === 1) {
+  51 |             if (academyXP > 100 && !lastAction) {
+> 52 |                 setMessages([{ role: "bot", content: "I see you've been growing in the Academy. You are a seed of grace becoming a tree of life. What is on your heart?" }]);
+     |                 ^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  53 |             } else if (lastAction === "bible_read") {
+  54 |                 setMessages([{ role: "bot", content: "The Word is alive in you. Do you have questions about what you just read?" }]);
+  55 |             }  react-hooks/set-state-in-effect
+   80:8   warning  React Hook useEffect has a missing dependency: 'WHISPERS'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             react-hooks/exhaustive-deps
+  246:33  error    A control must be associated with a text label                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          jsx-a11y/control-has-associated-label
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\components\portal\SpiritualCompass.tsx
+   48:66  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  179:49  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  179:84  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\components\ui\FloatingPrayerButton.tsx
+    1:20  warning  'useEffect' is defined but never used           @typescript-eslint/no-unused-vars
+   96:41  error    A control must be associated with a text label  jsx-a11y/control-has-associated-label
+  108:45  error    A control must be associated with a text label  jsx-a11y/control-has-associated-label
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\components\ui\GlobalAtmosphere.tsx
+  37:30  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\components\ui\ParticleVisualizer.tsx
+  103:9  error  A control must be associated with a text label  jsx-a11y/control-has-associated-label
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\components\ui\SanctuaryAudio.tsx
+   49:13  error  A control must be associated with a text label  jsx-a11y/control-has-associated-label
+  102:29  error  A control must be associated with a text label  jsx-a11y/control-has-associated-label
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\components\ui\Section.tsx
+  4:10  warning  'cn' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\components\ui\SpotlightCard.tsx
+   4:10   warning  'motion' is defined but never used                               @typescript-eslint/no-unused-vars
+  61:18   error    Unexpected any. Specify a different type                         @typescript-eslint/no-explicit-any
+  62:23   error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  62:211  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\context\AuthContext.tsx
+  51:17  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\context\AuthContext.tsx:51:17
+  49 |         if (stored) {
+  50 |             try {
+> 51 |                 setUser(JSON.parse(stored));
+     |                 ^^^^^^^ Avoid calling setState() directly within an effect
+  52 |             } catch (e) {
+  53 |                 console.error("Failed to parse user data", e);
+  54 |             }  react-hooks/set-state-in-effect
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\context\LanguageContext.tsx
+  30:13  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\context\LanguageContext.tsx:30:13
+  28 |         const savedLang = localStorage.getItem("divine_language") as Language;
+  29 |         if (savedLang && translations[savedLang]) {
+> 30 |             setLanguageState(savedLang);
+     |             ^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  31 |         }
+  32 |     }, []);
+  33 |  react-hooks/set-state-in-effect
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\hooks\useVisitorCount.ts
+  28:9  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Jesusendlessgrace\Website\jesusendlessgrace\src\hooks\useVisitorCount.ts:28:9
+  26 |         const currentEstimate = Math.floor(baseCount * progress);
+  27 |
+> 28 |         setCount(currentEstimate);
+     |         ^^^^^^^^ Avoid calling setState() directly within an effect
+  29 |
+  30 |         // 2. Simulate live increments (randomly every 5-15 seconds)
+  31 |         const interval = setInterval(() => {  react-hooks/set-state-in-effect
+
+✖ 319 problems (173 errors, 146 warnings)
+

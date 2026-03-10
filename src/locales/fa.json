@@ -1,0 +1,607 @@
+{
+    "common": {
+        "nav": {
+            "home": "خانه",
+            "media": "رسانه",
+            "grow": "رشد",
+            "pray": "دعا",
+            "bible": "کتاب مقدس",
+            "gospel": "انجیل",
+            "about": "درباره ما",
+            "impact": "تأثیرگذاری",
+            "community": "انجمن",
+            "legacy": "میراث",
+            "memorial": "یادبود",
+            "stream": "جریان",
+            "altar": "مذبح",
+            "hubs": "کانون‌ها",
+            "dashboard": "داشبورد",
+            "give": "هدیه"
+        },
+        "footer": {
+            "mission": "فیض بیکران عیسی را از طریق دعا، کتاب مقدس و مشارکت تجربه کنید.",
+            "rights": "تمامی حقوق محفوظ است. نور عیسی."
+        }
+    },
+    "hero": {
+        "badge": "جان‌های آنلاین امروز",
+        "title_top": "تو",
+        "title_bottom": "شناخته شده‌ای",
+        "subtitle": "خیلی قبل از اینکه جستجو کنی. خیلی قبل از اینکه زمزمه کنی. تو توسط کسی که تو را ساخته است دوست داشته شدی.",
+        "btn_experience": "تجربه عیسی",
+        "btn_pray": "درخواست دعا"
+    },
+    "media": {
+        "hero_badge": "تولید ویژه",
+        "hero_title_top": "کلام",
+        "hero_title_bottom": "تصویری",
+        "hero_subtitle": "انجیل را از طریق داستان‌سرایی سینمایی، آموزش‌های عمیق و پرستش جویای که برای رسیدن به روح مدرن طراحی شده است، تجربه کنید.",
+        "btn_watch_latest": "مشاهده آخرین‌ها",
+        "btn_library_details": "جزئیات کتابخانه",
+        "library_title": "کتابخانه رسانه‌ای",
+        "library_subtitle": "تمثیل‌های سینمایی، الهیات عمیق و عبادت‌های جوی.",
+        "cta_title": "هرگز یک <br /><span class=\"italic text-[#FFE600]\">مکاشفه</span> را از دست ندهید",
+        "cta_subtitle": "به حلقه داخلی ما بپیوندید تا تعالیم سینمایی انحصاری و دسترسی اول به تمثیل‌های جدید را دریافت کنید.",
+        "btn_get_access": "دسترسی انحصاری بگیرید",
+        "modal_initializing": "در حال آماده‌سازی پخش سینمایی",
+        "modal_connecting": "در حال اتصال به سرور شاهکار...",
+        "categories": {
+            "all": "همه",
+            "parables": "مثل‌های سینمایی",
+            "teachings": "آموزش‌های عمیق",
+            "worship": "پرستش فضایی",
+            "interviews": "مصاحبه‌ها"
+        },
+        "soundscapes_title": "نواهای مقدس",
+        "soundscapes_subtitle": "فضاهاي صوتی با کیفیت برای دعا و مدیتیشن عمیق.",
+        "label_soul_focus": "تمرکز روح",
+        "label_foundation": "بنیان کتاب‌مقدسی",
+        "label_reveal": "پشت مکاشفه",
+        "btn_listen": "اکنون گوش دهید",
+        "stats": {
+            "views": "بازدیدهای جهانی",
+            "listeners": "شنوندگان فعال"
+        }
+    },
+    "dashboard": {
+        "hero_badge": "حرم داخلی",
+        "greeting": "سلام بر شما،",
+        "subtitle": "تکانه معنوی شما در حال رشد است.",
+        "date_label": "تاریخ امروز",
+        "label_soul_state": "وضعیت روح",
+        "label_ai_recommended": "توصیه شده توسط هوش مصنوعی",
+        "label_recently": "اخیراً",
+        "label_rhythm": "ریتم مقدس",
+        "label_distillation": "تقطیر روح",
+        "label_threads": "رشته‌های شفاعت",
+        "soul_state_labels": {
+            "peaceful": "آرامش الهی",
+            "seeking_rest": "در جستجوی فیض",
+            "spirit_strength": "قوتِ روح",
+            "radiant_grace": "فیض تابان",
+            "compassionate": "پُر از مهر"
+        },
+        "stats": {
+            "amens": "آمین‌های انجمن",
+            "insights": "بصیرت‌های روح",
+            "plans": "طرح‌های تمام شده",
+            "xp": "امتیاز آکادمی"
+        },
+        "roadmap": {
+            "title": "نقشه راه سفر",
+            "subtitle": "مسیر بصری شما از طریق برنامه درسی.",
+            "steps": {
+                "start": "اولین برخورد",
+                "grace": "بنیاد فیض",
+                "intercess": "شفاعت عمیق",
+                "legacy": "حامل میراث"
+            }
+        },
+        "academy": {
+            "badge": "آکادمی فیض",
+            "title": "Grace Academy",
+            "stage": "Foundation Stage",
+            "hero_title": "مسیر فیض",
+            "hero_subtitle": "سفری هدایت‌شده و سینمایی برای تسلط بر زندگی یک پیرو. هر بار یک قدم.",
+            "xp_label": "تجربه آکادمی",
+            "lessons_completed": "درس‌های تکمیل شده",
+            "back_to_grow": "بازگشت به رشد",
+            "cta_title": "اولین نشان خود را دریافت کنید",
+            "cta_subtitle": "سطح پایه را تکمیل کنید و گواهینامه دیجیتال 'بذر فیض' را دریافت کنید.",
+            "btn_next": "درس بعدی",
+            "level_foundation_title": "شالوده",
+            "level_foundation_desc": "تسلط بر جوهر داستان انجیل.",
+            "level_rhythms_title": "ریتم‌های روزانه",
+            "level_rhythms_desc": "ایجاد یک پیاده‌روی با عیسی.",
+            "level_mission_title": "ماموریت",
+            "level_mission_desc": "به اشتراک گذاری نور با دیگران.",
+            "final_commission": "ماموریت شاگردی",
+            "node_story": "The Gospel Story",
+            "node_cross": "Understanding the Cross",
+            "node_decision": "Making the Choice",
+            "node_prayer": "Talking with God",
+            "node_word": "Reading the Word",
+            "node_community": "Walking Together",
+            "node_purpose": "Your New Identity",
+            "node_share": "Being a Witness",
+            "node_commission": "The Great Commission",
+            "locked_label": "Path Sealed",
+            "final_commission_subtitle": "THE END IS ONLY THE BEGINNING",
+            "achievements_label": "Your Achievements"
+        },
+        "orbit": {
+            "title": "مدار شفاعت",
+            "partners_waiting": "۳ شریک منتظر"
+        },
+        "quote": "شما امروز به خدا نزدیک‌تر از دیروز هستید. به تلاش ادامه دهید.",
+        "btn_keep_going": "ادامه دهید",
+        "reflections": {
+            "title": "تأملات روح",
+            "empty": "دفترچه تأملات شما در انتظار <br /> اولین ورودی شماست.",
+            "btn_start": "شروع به یادداشت‌نویسی",
+            "view_all": "مشاهده تمام بصیرت‌ها"
+        },
+        "urgency_label": "فوریت جهانی",
+        "weather_label": "آب و هوای معنوی",
+        "weather_regions": {
+            "north": "جریان شمالی",
+            "south": "تپش جنوبی",
+            "east": "خروش شرقی",
+            "west": "بادهای غربی"
+        },
+        "winds_label": "بادهای شفاعت",
+        "flow_direction": "جهت جریان",
+        "intensity": "شدت"
+    },
+    "newsletter": {
+        "hero_badge": "حلقه داخلی",
+        "hero_title": "بصیرت‌های الهی",
+        "hero_subtitle": "برای دریافت مثل‌های سینمایی، آموزه‌های عمیق و اولین دسترسی به تجربیات مقدس غوطه‌ور ما مشترک شوید.",
+        "placeholder": "آدرس ایمیل خود را وارد کنید...",
+        "btn_subscribe": "اشتراک در تجلی‌ها",
+        "success_title": "شما اکنون بخشی از حلقه داخلی هستید.",
+        "success_subtitle": "تقویم خود را برای برخورد سینمایی بعدی بررسی کنید.",
+        "btn_back": "بازگشت به حرم",
+        "expect_title": "چه چیزی در انتظار شماست",
+        "expect_subtitle": "بینش‌هایی فراتر از سطح",
+        "expect_item1_title": "تمثیل‌های خاموش",
+        "expect_item1_desc": "داستان‌های کوتاهی که قلب خدا را در هرج و مرج روزمره آشکار می‌کنند.",
+        "expect_item2_title": "عمق الهیات",
+        "expect_item2_desc": "زدودن سر و صدا برای یافتن حقیقت خالص انجیل.",
+        "expect_item3_title": "شفاعت جهانی",
+        "expect_item3_desc": "نیازهای فوری دعا از جوامع تحت آزار و آسیب‌دیده.",
+        "commitment_title": "یک نیت مقدس",
+        "commitment_desc": "ما برای فضای دیجیتال شما به اندازه فضای معنوی شما ارزش قائلیم. بدون اسپم. فقط فیض خالص و هدفمند. داده‌های شما به عنوان یک امانت مقدس محافظت می‌شود.",
+        "commitment_feat1": "پروتکل امن",
+        "commitment_feat2": "لغو اشتراک با یک کلیک"
+    },
+    "bible": {
+        "hero_badge": "کلمه زنده",
+        "hero_title_top": "خواندن",
+        "hero_title_bottom": "کتب مقدس",
+        "hero_subtitle": "کتاب مقدس نامه ای عاشقانه از طرف خدا به شماست. زنده، فعال و توانا در تغییر زندگی شما از درون به بیرون است.",
+        "votd_badge": "آیه روز",
+        "btn_share": "اشتراک گذاری آیه",
+        "copied": "کپی شد!",
+        "trek_title": "سفر ۴۰ روزه",
+        "trek_subtitle": "چهل روز برای ریشه دواندن در ایمان، ساختن قدرت و کشف هدف خود در مسیح.",
+        "label_perpetual_peace": "آرامش ابدی",
+        "label_meditation_mode": "حالت مدیتیشن",
+        "label_soul_resonance": "طنین روح",
+        "label_grace_pulse": "تپش فیض",
+        "btn_unfold": "آشکارسازی حقیقت",
+        "btn_meditate": "ورود به مدیتیشن",
+        "btn_reflection": "تأمل کامل",
+        "archive_title": "آرشیو الهی",
+        "archive_subtitle": "خواننده یکپارچه برای تأمل عمیق در کتب مقدس.",
+        "btn_focus": "حالت تمرکز",
+        "label_living_word": "کلام زنده",
+        "label_whisper": "نجوای روح",
+        "label_intensity": "شدت جوی",
+        "external_title": "ابزارهای مطالعه خارجی",
+        "deep_dive": "غواصی عمیق هوش مصنوعی",
+        "how_to_read": {
+            "title": "نحوه خواندن",
+            "subtitle": "نکات ساده برای کمک به شما در ارتباط با کلام خدا.",
+            "tip1_title": "اول دعا کنید",
+            "tip1_text": "از روح‌القدس بخواهید چشمان و قلب شما را به آنچه می‌خواهد به شما بگوید باز کند.",
+            "tip2_title": "کوچک شروع کنید",
+            "tip2_text": "نیازی به خواندن برای ساعت‌ها نیست. فقط ۵ تا ۱۰ دقیقه در روز می‌تواند زندگی شما را تغییر دهد.",
+            "tip3_title": "سوال بپرسید",
+            "tip3_text": "بپرسید: این درباره خدا چه می‌گوید؟ درباره من چه می‌گوید؟ چگونه می‌توانم آن را به کار ببرم؟"
+        },
+        "quote_heb412": "زیرا کلام خدا زنده و مقتدر و از هر شمشیر دو دم تیزتر است...",
+        "versions": {
+            "en": "نسخه استاندارد انگلیسی",
+            "ar": "فان دایک (عربی)",
+            "fa": "نسخه فارسی امروز",
+            "ur": "نسخه اردو جیو"
+        }
+    },
+    "impact": {
+        "hero_badge": "تموج جهانی",
+        "hero_title": "تموج بی‌پایان فیض",
+        "hero_subtitle": "شاهد قدرت دگرگون‌کننده انجیل باشید که ملت‌ها را لمس می‌کند، قلب‌ها را شفا می‌دهد و کلیسای جهانی را متحد می‌سازد.",
+        "stats": {
+            "souls": "جان‌های لمس شده",
+            "amens": "آمیین‌های زمزمه شده",
+            "nations": "ملت‌های لمس شده"
+        },
+        "map": {
+            "title": "Real-time Intercession Ripple",
+            "desc": "Witness the light of Christ spreading across every continent. Every pulse represents a soul reached, a heart changed, or a prayer answered in real-time.",
+            "join": "Join the Ripple",
+            "legend_persecuted": "Persecuted Strength",
+            "legend_new_believer": "New Believer",
+            "legend_active_prayer": "Active Prayer",
+            "legend_urgent": "Urgent Need"
+        },
+        "pillars": {
+            "intercession_title": "Global Intercession",
+            "intercession_desc": "Join thousands in real-time prayer for the most urgent needs on earth.",
+            "intercession_stat": "12,402 Active",
+            "grace_title": "Grace Points",
+            "grace_desc": "Your contributions directly fund Bibles for the unreached.",
+            "grace_stat": "85,200 Distributed",
+            "moments_title": "Divine Moments",
+            "moments_desc": "Visual testimonies of lives transformed by the Gospel this week.",
+            "moments_stat": "432 New This Week"
+        },
+        "cta": {
+            "title_top": "Be Part of the",
+            "title_accent": "Global Ripple",
+            "desc": "Your presence on this platform is not an accident. Join the movement of grace that is transforming the world.",
+            "btn_support": "Support Global Missions",
+            "btn_community": "Explore Circles"
+        }
+    },
+    "about": {
+        "hero_badge": "Our Story · Our Mission",
+        "hero_title_top": "Grace Without",
+        "hero_title_accent": "Boundaries",
+        "hero_subtitle": "What started as a small prayer has become a global ministry — creating free resources to help every soul encounter the endless love of Jesus.",
+        "stats": {
+            "impacted": "Lives Impacted",
+            "countries": "Countries",
+            "prayers": "Prayers Shared",
+            "free": "Always Free"
+        },
+        "timeline": {
+            "badge": "The Journey",
+            "title": "Timeline of Grace",
+            "item1_title": "The First Prayer",
+            "item1_desc": "A humble beginning in a small room, where the vision for Jesus Endless Grace was born through fervent prayer and a desire to reach the digital world.",
+            "item2_title": "A Global Reach",
+            "item2_desc": "Amidst global uncertainty, our platform reached its first 10,000 unique souls, providing hope and scripture in multiple languages.",
+            "item3_title": "The Prayer Wall",
+            "item3_desc": "Launched the interactive prayer wall, creating a digital sanctuary where believers from 150+ countries join together in intercession.",
+            "item4_title": "Endless Horizons",
+            "item4_desc": "Expanding into high-fidelity spiritual growth resources and deep gospel encounters, dedicated to the next generation of followers."
+        },
+        "global": {
+            "badge": "Global Impact",
+            "title_top": "Grace Without",
+            "title_accent": "Geographic Boundaries",
+            "desc": "From the bustling streets of Tokyo to the quiet villages of the Atlas Mountains, the light of Jesus is reaching every corner of the earth. Our digital platform serves as a bridge, bringing the hope of the Gospel to those who have never heard it.",
+            "nations": "Nations Reached",
+            "languages": "Languages Spoken"
+        },
+        "purpose": {
+            "badge": "The Purpose",
+            "title_top": "Making the Gospel",
+            "title_accent": "Compelling to Every Soul",
+            "desc1": "Jesus Endless Grace exists to bridge the gap between human brokenness and divine love. We believe that God's grace is not merely a concept, but a living reality available to everyone.",
+            "desc2": "In a world full of noise and religious complexity, we strive for simplicity: the simple, stunning truth that you are loved beyond measure by your Creator.",
+            "free_always": "Everything we create is free. Always.",
+            "foundation_badge": "Our Foundation",
+            "foundation_title": "Rooted in Prayer, Driven by Grace."
+        },
+        "vision": {
+            "title": "A Letter from the Heart",
+            "quote": "My only goal in this life is that one more person knows they are truly and endlessly loved by God. This platform is not a business, it is an offering. A digital seed sown into the harvest of souls.",
+            "visionary": "The Visionary",
+            "signature": "Endless Grace"
+        },
+        "beliefs": {
+            "badge": "Core Foundations",
+            "title": "What We Believe",
+            "bible_title": "The Bible",
+            "bible_desc": "God's inspired, authoritative word — our ultimate guide for faith and life.",
+            "one_god_title": "One God",
+            "one_god_desc": "Existing eternally in three persons: Father, Son, and Holy Spirit.",
+            "jesus_title": "Jesus Christ",
+            "jesus_desc": "Fully God and fully man. Born of a virgin, crucified, risen, and coming again.",
+            "salvation_title": "Salvation",
+            "salvation_desc": "A free gift from God, received by faith in Jesus Christ alone — not by works.",
+            "church_title": "The Church",
+            "church_desc": "The global body of believers united in love and mission to the world."
+        },
+        "cta": {
+            "title_top": "Join the",
+            "title_accent": "Mission",
+            "desc": "Whether through the prayer wall, sharing the gospel, or financial support — you are a vital part of what God is doing.",
+            "btn_support": "Support Our Work",
+            "btn_contact": "Get in Touch"
+        }
+    },
+    "pray": {
+        "hero_badge": "Live · Global Prayer Wall",
+        "hero_title_top": "You Are",
+        "hero_title_accent": "Not Alone",
+        "hero_subtitle": "Thousands of believers from every nation lift their voices together. Share your burden — and carry someone else's.",
+        "btn_submit": "Submit a Prayer",
+        "btn_see_requests": "See Requests",
+        "stats": {
+            "lifted": "Prayers Lifted",
+            "nations": "Nations",
+            "people": "People Praying",
+            "unceasing": "Unceasing Prayer"
+        },
+        "partner": {
+            "title": "Intercessory Orbits",
+            "desc": "You are currently connected to the global network. Pulse indicates a direct intercession happening now.",
+            "btn": "Find a Prayer Partner"
+        },
+        "tabernacle": {
+            "title": "The Global Tabernacle",
+            "desc": "Enter the high-fidelity immersive space for deep, focused intercession.",
+            "btn": "Enter Tabernacle"
+        },
+        "wall": {
+            "badge": "Community Prayer Wall",
+            "title_top": "Carry Each Other's",
+            "title_accent": "Burdens",
+            "btn_add": "Add Request",
+            "btn_load_more": "Load More Prayers",
+            "praying": "people praying",
+            "btn_pray": "Pray",
+            "btn_prayed": "Prayed ✓"
+        },
+        "how": {
+            "badge": "How It Works",
+            "title": "Simple. Safe. Powerful.",
+            "step1_title": "Share Anonymously",
+            "step1_desc": "Submit your prayer request privately. We review every submission before it appears on the wall.",
+            "step2_title": "Global Community Prays",
+            "step2_desc": "Believers from over 143 nations see your request and pray specifically for you, by name.",
+            "step3_title": "Safe & Moderated",
+            "step3_desc": "All content is reviewed. Your identity is protected. We take your vulnerability seriously."
+        },
+        "cta": {
+            "title": "Your Prayer Matters",
+            "desc": "Whatever you're carrying — grief, fear, hope, longing — bring it here. This community will stand with you.",
+            "btn": "Share Your Request"
+        }
+    },
+    "donate": {
+        "hero_badge": "Kingdom Builders",
+        "hero_title_top": "Invest in",
+        "hero_title_accent": "Eternity",
+        "hero_subtitle": "Your generosity is a bridge for souls to cross from darkness into light. Everything we do starts with your heart.",
+        "toggle_monthly": "Monthly",
+        "toggle_one_time": "One-Time",
+        "impact_label": "Select Your Impact",
+        "other_placeholder": "Other",
+        "monthly_impact": "Your gift of <strong>${amount}/mo</strong> provides resources for <strong>{count}</strong> new believers every month.",
+        "btn_give": "Give ${amount} {period}",
+        "period_monthly": "Monthly",
+        "period_one_time": "",
+        "secure_checkout": "Secure Checkout",
+        "encrypted": "256-bit Encrypted",
+        "impact": {
+            "reach_title": "Global Reach",
+            "reach_desc": "Your giving helps us reach millions of people in over 190 countries with the Gospel.",
+            "creation_title": "Content Creation",
+            "creation_desc": "Producing high-quality devotionals, videos, and Bible resources for free distribution.",
+            "ministry_title": "Prayer Ministry",
+            "ministry_desc": "Supporting our 24/7 prayer wall and responding to broken hearts with hope."
+        },
+        "verse": "God loves a cheerful giver.",
+        "verse_ref": "2 Corinthians 9:7"
+    },
+    "gospel": {
+        "hero_badge": "روایت حاکمانه",
+        "hero_title": "انجیل",
+        "hero_subtitle": "پشت هر چهره، داستانی از اشتیاق نهفته است. پیام امید و رستگاری را کشف کنید که همه چیز را تغییر می‌دهد.",
+        "sections": {
+            "monumental_broken": "شکستگی",
+            "monumental_broken_sub": "A world in shadow, a heart apart",
+            "monumental_sacrifice": "فداکاری",
+            "monumental_sacrifice_sub": "The bridge of blood, the path of peace",
+            "monumental_victory": "پیروزی",
+            "monumental_victory_sub": "The stone is rolled, the silence broken",
+            "monumental_risen": "برخاسته",
+            "monumental_risen_sub": "او تا ابد زنده است",
+            "fall_poetic": "پشت هر چهره، داستانی از اشتیاق نهفته است. ما سکوتی را حس می‌کنیم که موفقیت نمی‌تواند آن را پر کند، و خلأیی که روابط نمی‌توانند آن را پل بزنند. این درد عمیق معنوی قلبی است که از خالق خود جدا شده است - سایه‌ای از شکستگی که هرگز قرار نبود به تنهایی حمل کنیم.",
+            "redemption_poetic": "خدا از راه دور به شکستگی ما نگاه نکرد. در عیسی، او به سایه ما قدم گذاشت. او سنگینی گناه ما و نیش درد ما را بر خود گرفت. بر روی چوبی خشن، او تبدیل به پل شد - بمرد تا ما زنده بمانیم، بدهی را پرداخت کرد که هرگز نمی‌توانستیم صاف کنیم، تا بتوانیم در آزادی مطلق گام برداریم.",
+            "restoration_poetic": "قرار بود قبر پایان کار باشد، اما برای عیسی، تنها یک آستانه بود. وقتی او از میان مردگان برخاست، نه تنها زنده ماند؛ بلکه پیروز شد. او زنجیرهای مرگ را در هم شکست و ثابت کرد که عشق قدرتمندتر از گور است. پیروزی او این وعده است که هیچ تاریکی آنقدر عمیق نیست که نور او نتواند به آن برسد."
+        },
+        "btn_learn_more": "درباره انجیل بیشتر بدانید",
+        "btn_accept_jesus": "امروز عیسی را بپذیرید",
+        "reflection": {
+            "title": "قبل از اینکه ادامه دهید،",
+            "subtitle": "به قلب خود گوش دهید.",
+            "quote": "باز ایستید و بدانید که من خدا هستم.",
+            "pause": "توقف",
+            "breathe": "نفس بکش",
+            "reflect": "تأمل"
+        },
+        "testimonies_title": "صداهای فیض",
+        "testimonies_subtitle": "داستان‌های واقعی از دگرگونی",
+        "decision_title": "تصمیم گیری",
+        "abc_steps": {
+            "a_title": "اعتراف",
+            "a_desc": "اعتراف کنید که گناه کرده‌اید - که به جای خدا برای خود زندگی کرده‌اید. این درباره شرم نیست، بلکه درباره صداقت است.",
+            "b_title": "ایمان",
+            "b_desc": "ایمان بیاورید که عیسی برای گناهان شما مرد و دوباره برخاست. اعتماد کنید که فداکاری او برای پوشاندن هر کاری که انجام داده‌اید کافی است.",
+            "c_title": "تعهد",
+            "c_desc": "زندگی خود را وقف دنبال کردن عیسی کنید. نه یک مذهب، بلکه یک رابطه. نه قوانین، بلکه یک خداوند زنده که با شما راه خواهد رفت."
+        },
+        "simple_beginning": "یک شروع ساده",
+        "simple_prayer": "عیسی، من به تو اعتماد دارم. گذشته‌ام را ببخش. آینده‌ام را هدایت کن. من امروز زندگی تو را دریافت می‌کنم.",
+        "btn_i_prayed": "من این دعا را کردم",
+        "whats_next": "بعد چه؟",
+        "whats_next_items": {
+            "prayer_wall_title": "به دیوار دعا بپیوندید",
+            "prayer_wall_desc": "شما تنها نیستید. قلب خود را با یک جامعه جهانی به اشتراک بگذارید.",
+            "grow_daily_title": "روزانه رشد کنید",
+            "grow_daily_desc": "سفر ۴۰ روزه خود را شروع کنید و در تأملات روزانه غرق شوید.",
+            "sacred_library_title": "کتابخانه مقدس",
+            "sacred_library_desc": "دسترسی به راهنماهای مطالعه با کیفیت و منابع ایمنی."
+        },
+        "decision": {
+            "hero_badge": "یک سفر مقدس",
+            "hero_title": "تصمیم شما",
+            "hero_subtitle": "قدم به قدم، بیایید کاوش کنیم که پیروی از عیسی به چه معناست. این سفری قلبی است که با سرعت خودتان انجام می‌دهید.",
+            "step_label": "قدم",
+            "part_prefix": "بخش",
+            "part_of": "از",
+            "btn_back": "بازگشت",
+            "btn_continue": "ادامه سفر",
+            "btn_complete": "سفر من تکمیل شد",
+            "step1": {
+                "title": "از نظر روحانی کجا هستید؟",
+                "text": "هیچ پاسخ اشتباهی وجود ندارد. همه از جایی شروع می‌کنند. شاید کنجکاو هستید، شاید درد می‌کشید، شاید برای چیزی جدید آماده‌اید. همه این‌ها در اینجا خوش آمدند.",
+                "option1": "من کنجکاو هستم - می‌خواهم بیشتر بدانم",
+                "option2": "قبلاً ایمان داشتم، اما دور شدم",
+                "option3": "در جستجوی معنا و آرامش هستم",
+                "option4": "در حال حاضر ایمان دارم، اما می‌خواهم عمیق‌تر بروم"
+            },
+            "step2": {
+                "title": "در جستجوی چه چیزی هستید؟",
+                "text": "در اعماق وجود، همه ما به دنبال چیزی هستیم. چه چیزی امروز شما را به اینجا کشانده است؟",
+                "peace": "آرامش",
+                "peace_desc": "می‌خواهم از احساس اضطراب و ترس دست بکشم",
+                "purpose": "هدف",
+                "purpose_desc": "می‌خواهم بدانم چرا اینجا هستم",
+                "forgiveness": "بخشش",
+                "forgiveness_desc": "من بار گناه و شرمی را حمل می‌کنم که نمی‌توانم از شر آن خلاص شوم",
+                "love": "عشق",
+                "love_desc": "می‌خواهم واقعاً شناخته شوم و پذیرفته شوم",
+                "hope": "امید",
+                "hope_desc": "من امیدم را از دست داده‌ام و به چیزی برای چنگ زدن نیاز دارم",
+                "community": "انجمن",
+                "community_desc": "از احساس تنهایی خسته شده‌ام"
+            },
+            "step3": {
+                "title": "عیسی کیست؟",
+                "text1": "او فقط یک شخصیت تاریخی نیست. او فقط یک معلم خوب نیست. او کسی است که هر اشتباهی را که تا به حال مرتکب شده‌اید می‌دانست - و با این حال انتخاب کرد که برای شما بمیرد.",
+                "verse": "خداوند محبت خود را به ما ثابت کرد، زیرا هنگامی که ما هنوز گناهکار بودیم، مسیح در راه ما مرد.",
+                "cite": "رومیان ۵: ۸",
+                "text2": "بر روی صلیب، عیسی هر گناه، هر شرم، هر تکه شکستگی را جذب کرد - تا شما بخشیده شوید و نو شوید. سه روز بعد، او از مردگان برخاست و برای همیشه بر مرگ پیروز شد.",
+                "text3": "او امروز زنده است. و او زندگی نوینی به شما پیشنهاد می‌دهد."
+            },
+            "step4": {
+                "title": "فیض چیست؟",
+                "text1": "فیض یعنی دریافت چیزی که به دست نیاورده‌اید و لیاقت آن را ندارید. نجات پاداشی برای رفتار خوب نیست - بلکه هدیه‌ای است که آزادانه توسط خدایی که شما را فراتر از اندازه دوست دارد، داده شده است.",
+                "verse": "زیرا به فیض و از راه ایمان نجات یافته‌اید، و این از خودتان نیست، بلکه بخشش خداست.",
+                "cite": "افسسیان ۲: ۸",
+                "text2": "شما نیازی ندارید که ابتدا زندگی خود را پاک کنید. نیازی ندارید که \"به اندازه کافی خوب\" باشید. فقط باید همانطور که هستید بیایید.",
+                "admit_bold": "اعتراف",
+                "admit_text": "کنید که به خدا نیاز دارید - که نمی‌توانید خودتان را نجات دهید.",
+                "believe_bold": "ایمان",
+                "believe_text": "بیاورید که عیسی برای گناهان شما مرد و دوباره برخاست.",
+                "commit_bold": "تعهد",
+                "commit_text": "کنید که زندگی خود را وقف پیروی از او کنید - نه به طور کامل، بلکه با تمام قلب."
+            },
+            "step5": {
+                "title": "قدم بعدی شما",
+                "text1": "اگر چیزی در قلب شما تکان می‌خورد - اگر حس می‌کنید که خدا شما را فرا می‌خواند - آن را نادیده نگیرید. این می‌تواند مهم‌ترین لحظه زندگی شما باشد.",
+                "prayer": "خداوند عیسی، من اعتراف می‌کنم که جدا از تو زندگی کرده‌ام. من گناه کرده‌ام و نمی‌توانم خودم را نجات دهم. ایمان دارم که تو برای گناهان من بر روی صلیب مردی و دوباره برخاستی. امروز، من از زندگی قدیمی خود بازمی‌گردم و به تو اعتماد می‌کنم. به قلب من بیا. نجات‌دهنده و خداوند من باش. من زندگی‌ام را به تو می‌دهم.",
+                "amen": "آمین.",
+                "rejoice": "اگر این دعا را کردید و قلباً به آن اعتقاد داشتید، فرشتگان در آسمان هم‌اکنون در حال شادی هستند.",
+                "resource1_title": "کتاب مقدس را بخوانید",
+                "resource1_desc": "با انجیل یوحنا شروع کنید.",
+                "resource2_title": "به دیوار دعا بپیوندید",
+                "resource2_desc": "قلب خود را با جامعه ما به اشتراک بگذارید.",
+                "resource3_title": "یک کلیسا پیدا کنید",
+                "resource3_desc": "از خدا بخواهید شما را به یک جامعه راهنمایی کند.",
+                "resource4_title": "به غسل تعمید فکر کنید",
+                "resource4_desc": "نمادی از زندگی جدید شما در مسیح."
+            }
+        }
+    },
+    "altar": {
+        "hero_badge": "شعله ابدی",
+        "hero_title": "مذبح جهانی",
+        "hero_subtitle": "شما به تنهایی عبادت نمی‌کنید. روح خود را با هزاران نفر در سراسر جهان در این فضای مقدس متحد همگام کنید.",
+        "labels": {
+            "souls": "جان‌های همگام",
+            "intensity": "شدت پرستش",
+            "hold_amen": "نگه دارید برای آمین",
+            "atmo_peace": "آرامش عمیق",
+            "atmo_joy": "شادی حاکمانه",
+            "atmo_fire": "آتش مقدس",
+            "atmo_spirit": "روح ملایم"
+        }
+    },
+    "stream": {
+        "hero_badge": "جریان نبوی در لحظه",
+        "hero_title": "جریان الهی",
+        "hero_subtitle": "بصیرت‌های همگام و تأثیرات جهانی که در لحظه آشکار می‌شوند. ضربان قلب پادشاهی را تجربه کنید.",
+        "labels": {
+            "intensity": "شدت روح",
+            "synced": "جان‌های همگام",
+            "morning": "منای صبحگاهی",
+            "echo": "پژواک جهانی"
+        },
+        "atmosphere_title": "جوی نبوی"
+    },
+    "community": {
+        "hero_badge": "پناهگاه مشترک",
+        "hero_title": "حلقه‌های الهی",
+        "hero_subtitle": "یافتن قدرت در اتحاد. حوزه‌های متمرکز رشد را با برادران و خواهران از سراسر جهان کاوش کنید.",
+        "circles_title": "کاوش در حلقه‌های متمرکز",
+        "btn_enter": "ورود به حلقه"
+    },
+    "outreach": {
+        "hero_badge": "ماموریت‌های پادشاهی",
+        "hero_title": "تأثیر استراتژیک",
+        "hero_subtitle": "حمایت از کسانی که در خط مقدم فیض هستند. ماموریت‌های استراتژیک متمرکز بر سخت‌ترین مکان‌ها.",
+        "btn_support": "حمایت از پروژه"
+    },
+    "hubs": {
+        "hero_badge": "حضور محلی",
+        "hero_title": "کانون‌های کلیسایی",
+        "hero_subtitle": "قبیله خود را پیدا کنید. با ایمانداران محلی، حلقه‌های زیرزمینی و کانون‌های استراتژیک دعا در شهر خود ارتباط برقرار کنید.",
+        "safety_title": "پروتکل ایمنی",
+        "safety_desc": "تمام کانون‌ها در مناطق پرخطر از پوشش مختصات رمزگذاری شده سرتاسری استفاده می‌کنند. مکان‌های دقیق فقط پس از تایید شبانی به اشتراک گذاشته می‌شود.",
+        "btn_verify": "تاییدیه بگیرید",
+        "btn_request": "درخواست دسترسی",
+        "btn_found": "یک کانون تاسیس کنید",
+        "found_subtitle": "یک حلقه محلی شروع کنید"
+    },
+    "legacy": {
+        "hero_badge": "میراث ابدی",
+        "hero_title": "طومار میراث الهی",
+        "hero_subtitle": "سفر روحانی خود را به یک میراث ابدی تبدیل کنید. ایمان شما بزرگترین هدیه‌ای است که می‌توانید به جا بگذارید.",
+        "items": {
+            "milestone_first_step": {
+                "title": "اولین قدم",
+                "desc": "شما سفر خود را با یک دعای ساده برای آرامش آغاز کردید."
+            },
+            "achievement_commitment": {
+                "title": "تعهد به رشد",
+                "desc": "اولین طرح دعای ۷ روزه خود را تکمیل کردید: 'یافتن آرامش در هرج و مرج'."
+            },
+            "impact_ripple": {
+                "title": "موج شفاعت",
+                "desc": "دعاهای شما به موج جهانی پیوست و ۱۴ ملت مختلف را لمس کرد."
+            },
+            "achievement_knowledge": {
+                "title": "حامل دانش",
+                "desc": "بر مبانی فیض در آکادمی مسلط شدید."
+            },
+            "prophetic_light": {
+                "title": "نور ادامه دارد",
+                "desc": "میراث روحانی شما برای نسل‌های آینده حفظ می‌شود."
+            }
+        },
+        "ai_summary_title": "خلاصه معنوی هوش مصنوعی",
+        "ai_summary_text": "شما در حال ساختن میراثی از شفقت فعال هستید. سفر شما با آرامش عمیق روحی تعریف می‌شود که از طریق شفاعت مستمر جهانی به دیگران گسترش می‌دهید. زندگی شما فرکانسی از فیض را می‌تاباند که از مرزهای زبانی فراتر می‌رود.",
+        "btn_share": "اشتراک‌گذاری میراث",
+        "btn_archive": "آرشیو مسیر",
+        "cta_title": "به نوشتن داستان خود ادامه دهید.",
+        "back_to_dashboard": "بازگشت به مرکز فرماندهی"
+    }
+}
